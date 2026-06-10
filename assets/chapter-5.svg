@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="第5章 · 智能嵌入技术">
+  <defs>
+    <pattern id="lines" width="1200" height="44" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="43.5" x2="1200" y2="43.5" stroke="#dfd3c5" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b6402d"/>
+    </marker>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#173f61" flood-opacity=".11"/>
+    </filter>
+    <style>
+      text { font-family: "KaiTi","STKaiti","Songti SC",serif; fill:#24313d; }
+      .title { font-size:34px; font-weight:700; fill:#173f61; }
+      .sub { font-size:17px; fill:#66737a; letter-spacing:2px; }
+      .label { font-size:22px; font-weight:700; fill:#173f61; }
+      .small { font-size:17px; fill:#24313d; }
+      .tiny { font-size:14px; fill:#66737a; }
+      .key { font-size:20px; font-weight:700; fill:#b6402d; }
+      .box { fill:#fffdf8; stroke:#173f61; stroke-width:2.2; }
+      .softbox { fill:#dce9ef; stroke:#173f61; stroke-width:1.8; }
+      .wire { fill:none; stroke:#173f61; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+      .arrow { fill:none; stroke:#b6402d; stroke-width:3; stroke-linecap:round; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="620" rx="24" fill="#fbf7ee"/>
+  <rect width="1200" height="620" rx="24" fill="url(#lines)" opacity=".8"/>
+  <line x1="58" y1="0" x2="58" y2="620" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+  <text x="86" y="62" class="title">第5章 · 智能嵌入技术</text>
+  <text x="88" y="91" class="sub">场景：洗衣机里藏着一台“专用小电脑”</text>
+  <path d="M86 108 C350 103 775 111 1114 106" class="wire" stroke-width="1.5" opacity=".35"/>
+
+  <g filter="url(#soft)">
+    <rect x="90" y="157" width="325" height="345" rx="18" class="box"/>
+    <text x="252" y="194" text-anchor="middle" class="key">外部世界</text>
+    <path d="M133 390 C175 333 225 333 269 390" class="wire"/>
+    <path d="M148 388 Q200 433 255 388" class="wire"/>
+    <circle cx="180" cy="296" r="27" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <text x="180" y="302" text-anchor="middle" class="small">水位</text>
+    <circle cx="300" cy="296" r="27" fill="#f3cfaa" stroke="#173f61" stroke-width="2"/>
+    <text x="300" y="302" text-anchor="middle" class="small">重量</text>
+    <text x="252" y="457" text-anchor="middle" class="small">传感器采集 DATA</text>
+
+    <rect x="476" y="148" width="310" height="365" rx="28" fill="#f4efe5" stroke="#173f61" stroke-width="3"/>
+    <circle cx="631" cy="322" r="105" fill="#dbe8ed" stroke="#173f61" stroke-width="4"/>
+    <circle cx="631" cy="322" r="68" fill="#fff" stroke="#173f61" stroke-width="2"/>
+    <rect x="520" y="178" width="92" height="42" rx="7" fill="#b6402d"/>
+    <text x="566" y="206" text-anchor="middle" style="font:700 17px sans-serif;fill:#fff">CPU</text>
+    <rect x="631" y="178" width="112" height="42" rx="7" fill="#d5a84b"/>
+    <text x="687" y="206" text-anchor="middle" class="small">OS + APP</text>
+    <text x="631" y="465" text-anchor="middle" class="key">嵌入式系统</text>
+
+    <rect x="865" y="182" width="250" height="285" rx="18" class="box"/>
+    <text x="990" y="222" text-anchor="middle" class="key">控制输出</text>
+    <path d="M923 292 H1053 M923 330 H1053" class="wire"/>
+    <circle cx="990" cy="383" r="45" fill="#6d9271" stroke="#173f61" stroke-width="2"/>
+    <path d="M990 345 V421 M952 383 H1028" class="wire"/>
+    <text x="990" y="455" text-anchor="middle" class="small">进水 · 滚筒 · 时间</text>
+  </g>
+  <path d="M423 328 H465" class="arrow"/>
+  <path d="M797 328 H853" class="arrow"/>
+
+  <rect x="82" y="545" width="1036" height="48" rx="12" fill="#173f61"/>
+  <text x="600" y="577" text-anchor="middle" style="font:700 21px 'KaiTi','STKaiti',serif;fill:#fffdf8">普通电脑“多而强”，嵌入式系统“专而省”：专用、可裁剪、低功耗、高可靠</text>
+</svg>

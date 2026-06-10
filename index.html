@@ -177,6 +177,22 @@
       font-family: "STKaiti", "KaiTi", serif;
       font-size: clamp(25px, 4vw, 34px); line-height: 1.25;
     }
+    .memory-map {
+      overflow: hidden; margin: 0 0 28px;
+      background: #fbf7ee;
+      border: 1px solid rgba(21, 58, 91, .2);
+      box-shadow: 0 10px 28px rgba(31, 35, 37, .08);
+    }
+    .memory-map img {
+      display: block; width: 100%; height: auto;
+    }
+    .memory-map figcaption {
+      padding: 11px 16px 12px;
+      color: var(--navy); background: rgba(220, 231, 236, .55);
+      border-top: 1px solid rgba(21, 58, 91, .13);
+      font-size: 14px; line-height: 1.6;
+    }
+    .memory-map figcaption b { color: var(--red); }
 
     .questions { display: grid; gap: 5px; }
     .question {
@@ -251,6 +267,8 @@
       .chapter { margin-top: 28px; padding: 26px 20px; }
       .chapter-head { grid-template-columns: 55px 1fr; gap: 12px; }
       .chapter-no { font-size: 42px; }
+      .memory-map { margin-bottom: 22px; }
+      .memory-map figcaption { padding: 10px 12px; font-size: 13px; }
       .question { padding-left: 21px; }
       .memory { padding: 48px 16px 15px; }
     }
@@ -270,11 +288,13 @@
         margin: 0; padding: 0; border: 0; box-shadow: none;
         break-before: page; background: #fff;
       }
-      .chapter-head, .memory {
+      .chapter-head, .memory, .memory-map {
         -webkit-print-color-adjust: exact; print-color-adjust: exact;
       }
       .question { break-inside: avoid; }
-      .memory { break-inside: avoid; }
+      .memory, .memory-map { break-inside: avoid; }
+      .memory-map { margin-bottom: 7mm; box-shadow: none; }
+      .memory-map figcaption { font-size: 9pt; }
       a { text-decoration: none; }
     }
   </style>
@@ -310,6 +330,11 @@
             <span class="chapter-no">01</span>
             <div><small>CHAPTER</small><h2>第1章 物联网绪论</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-1.svg" alt="第1章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>把物联网想成智慧城市：感知层采集，网络层传输，应用层管理。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="1. 物联网及“物”的条件">
               <h3>1. 物联网及“物”的条件</h3>
@@ -335,6 +360,11 @@
             <span class="chapter-no">02</span>
             <div><small>CHAPTER</small><h2>第2章 自动识别技术</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-2.svg" alt="第2章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>把自动识别想成仓库闸门：标签存信息，识读器采集，系统高层处理。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="2. 自动识别技术">
               <h3>2. 自动识别技术</h3>
@@ -357,6 +387,11 @@
             <span class="chapter-no">03</span>
             <div><small>CHAPTER</small><h2>第3章 传感器与无线传感网</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-3.svg" alt="第3章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>把无线传感网想成森林巡逻队：节点感知、自动组网、协作预警。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="1. 传感器">
               <h3>1. 传感器</h3>
@@ -394,6 +429,11 @@
             <span class="chapter-no">04</span>
             <div><small>CHAPTER</small><h2>第4章 定位技术</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-4.svg" alt="第4章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>把定位服务想成打车流程：先定位，再查地图，最后提供附近服务。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="1. 全球卫星导航系统">
               <h3>1. 全球卫星导航系统</h3>
@@ -422,6 +462,11 @@
             <span class="chapter-no">05</span>
             <div><small>CHAPTER</small><h2>第5章 智能嵌入技术</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-5.svg" alt="第5章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>把嵌入式系统想成洗衣机里的专用小电脑：采集、计算、控制。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="1. 嵌入式系统">
               <h3>1. 嵌入式系统</h3>
@@ -438,6 +483,11 @@
             <span class="chapter-no">06</span>
             <div><small>CHAPTER</small><h2>第6章 通信组网技术</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-6.svg" alt="第6章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>通信技术像工具箱：按速度、距离、功耗选工具；5G 解决快、多、稳及时。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="6. 近距离通信技术比较">
               <h3>6. 近距离通信技术比较</h3>
@@ -454,6 +504,11 @@
             <span class="chapter-no">07</span>
             <div><small>CHAPTER</small><h2>第7章 物联网网络服务</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-7.svg" alt="第7章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>追踪一箱牛奶：读 EPC 标签，NS 找地址，EPCIS 查档案，PML 展示内容。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="1. IOT-NS 与 IOT-IS">
               <h3>1. IOT-NS 与 IOT-IS</h3>
@@ -470,6 +525,11 @@
             <span class="chapter-no">08</span>
             <div><small>CHAPTER</small><h2>第8章 海量数据存储与处理</h2></div>
           </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-8.svg" alt="第8章视觉记忆场景图"
+                 width="1200" height="620" loading="lazy">
+            <figcaption><b>看图记忆：</b>数据中心像三层数字工厂；数据存储沿着单机、网络、分布式、云端升级。</figcaption>
+          </figure>
           
           <div class="questions"><article class="question" data-search="1. 数据中心组成">
               <h3>1. 数据中心组成</h3>
