@@ -17,15 +17,18 @@
       <text x="85" y="49" class="title">6-10 5G 三大应用场景</text>
       <text x="87" y="78" class="sub">三条专用车道：一条快、一条装得多、一条稳且及时</text>
       <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M600 675Q600 662 244.7 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 600.0 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 955.3 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/>
       <g filter="url(#shadow)">
               <rect x="76.0" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="88.0" y="132.0" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+
               <text x="244.66666666666666" y="159.0" text-anchor="middle" class="key">eMBB：快</text>
               <rect x="178.66666666666666" y="331.8" width="95" height="90" rx="10" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M273.66666666666663 351.8L314.66666666666663 328.8V424.8L273.66666666666663 401.8Z" fill="#f2cda8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="226.66666666666666" y="388.8" text-anchor="middle" style="font:700 30px Georgia;fill:#bd4632">4K</text>
               <text x="244.66666666666666" y="592.0" text-anchor="middle" class="body">4K/8K、VR/AR、高速下</text><text x="244.66666666666666" y="612.0" text-anchor="middle" class="body">载</text>
             </g><g filter="url(#shadow)">
               <rect x="431.3" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="443.3" y="132.0" width="313.3" height="38" rx="9" fill="#dce9ef"/>
+
               <text x="600.0" y="159.0" text-anchor="middle" class="key">mMTC：多</text>
               <rect x="533.0" y="363.8" width="35" height="73" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="580.0" y="318.8" width="42" height="118" fill="#f2cda8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="635.0" y="344.8" width="34" height="92" fill="#739477" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         <g fill="#d9aa48"><circle cx="551.0" cy="386.8" r="5"/><circle cx="600.0" cy="351.8" r="5"/><circle cx="600.0" cy="376.8" r="5"/><circle cx="652.0" cy="376.8" r="5"/></g>
@@ -33,11 +36,13 @@
             </g><g filter="url(#shadow)">
               <rect x="786.7" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="798.7" y="132.0" width="313.3" height="38" rx="9" fill="#e8ddd0"/>
+
               <text x="955.3333333333333" y="159.0" text-anchor="middle" class="key">URLLC：稳及时</text>
               <path d="M887.3333333333333 400.8V372.8L913.3333333333333 339.8H990.3333333333333L1020.3333333333333 372.8V400.8Z" fill="#f2cda8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="913.3333333333333" cy="403.8" r="15" fill="#173f61"/><circle cx="995.3333333333333" cy="403.8" r="15" fill="#173f61"/><path d="M925.3333333333333 345.8L940.3333333333333 372.8H991.3333333333333L977.3333333333333 345.8Z" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
               <text x="955.3333333333333" y="612.0" text-anchor="middle" class="body">自动驾驶、机械臂、远程控制</text>
             </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">同一张 5G 网络切成三条能力车道：高速、海量连接、低时延高可靠</text>
       <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
       <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">eMBB 管快，mMTC 管多，URLLC 管稳和及时</text>
     </svg>

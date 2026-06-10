@@ -62,4 +62,7 @@
     <text x="971" y="516" text-anchor="middle" class="body">普通传感器只有感官</text>
     <text x="971" y="545" text-anchor="middle" class="label">智能传感器 = 感官 + 大脑</text>
   </g>
+  <path d="M794 359 H816" class="arrow"/>
+  <text x="805" y="337" text-anchor="middle" class="tiny">同时具备</text>
+  <text x="600" y="624" text-anchor="middle" class="body">关系：感知与处理形成主工作流；自检、校准、补偿、诊断不断保证主工作流准确可靠</text>
 </svg>

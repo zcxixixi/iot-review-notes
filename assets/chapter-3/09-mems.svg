@@ -65,4 +65,7 @@
     </g>
     <text x="850" y="524" text-anchor="middle" class="body">低 = 成本低；少 = 功耗少；高 = 可靠性高</text>
   </g>
+  <path d="M552 359 H574" class="arrow"/>
+  <text x="563" y="337" text-anchor="middle" class="tiny">集成后带来</text>
+  <text x="600" y="624" text-anchor="middle" class="body">关系：微传感器感知 + 处理电路判断 + 微执行器动作，集成在芯片后形成小、轻、低耗、可靠、可批产的智能系统</text>
 </svg>

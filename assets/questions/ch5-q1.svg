@@ -17,9 +17,11 @@
       <text x="85" y="49" class="title">5-1 嵌入式系统：设备里的专用小电脑</text>
       <text x="87" y="78" class="sub">洗衣机内部既有四个部件，也有五个设计要求</text>
       <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M600 675Q600 662 173.6 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 386.8 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 600.0 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 813.2 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 1026.4 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 280.2 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 493.4 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 706.6 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 919.8 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/>
       <g filter="url(#shadow)">
               <rect x="76.0" y="120.0" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="88.0" y="132.0" width="171.2" height="38" rx="9" fill="#f2cda8"/>
+
               <text x="173.6" y="159.0" text-anchor="middle" class="key">处理器</text>
               <rect x="139.0" y="201.725" width="69.1" height="69.1" rx="7.2" fill="#d9aa48" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <rect x="155.6" y="218.325" width="36.0" height="36.0" rx="4.3" fill="#fff" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M129.0 214.725L139.0 214.725" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M129.0 236.325L139.0 236.325" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M129.0 257.925L139.0 257.925" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M208.2 214.725L218.2 214.725" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M208.2 236.325L218.2 236.325" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M208.2 257.925L218.2 257.925" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.0 191.725L152.0 201.725" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M173.6 191.725L173.6 201.725" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M195.2 191.725L195.2 201.725" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.0 270.925L152.0 280.925" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M173.6 270.925L173.6 280.925" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M195.2 270.925L195.2 280.925" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -27,6 +29,7 @@
             </g><g filter="url(#shadow)">
               <rect x="289.2" y="120.0" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="301.2" y="132.0" width="171.2" height="38" rx="9" fill="#dce9ef"/>
+
               <text x="386.79999999999995" y="159.0" text-anchor="middle" class="key">外围硬件</text>
               <path d="M376.69999999999993 197.42499999999998V250.725A20.2 20.2 0 1 0 396.9 250.725V197.42499999999998A10.1 10.1 0 0 0 376.69999999999993 197.42499999999998Z" fill="#fff" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M386.79999999999995 217.625V263.72499999999997" stroke="#bd4632" stroke-width="8.6" stroke-linecap="round"/>
@@ -34,6 +37,7 @@
             </g><g filter="url(#shadow)">
               <rect x="502.4" y="120.0" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="514.4" y="132.0" width="171.2" height="38" rx="9" fill="#e8ddd0"/>
+
               <text x="600.0" y="159.0" text-anchor="middle" class="key">操作系统</text>
               <rect x="555.4" y="198.92499999999998" width="89.3" height="74.9" rx="8.6" fill="#dce9ef" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M555.4 219.725H644.6" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="569.0" cy="208.92499999999998" r="3.6" fill="#bd4632"/><circle cx="580.6" cy="208.92499999999998" r="3.6" fill="#d9aa48"/><path d="M574.8 242.125H625.2M574.8 257.22499999999997H610.8" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -41,12 +45,14 @@
             </g><g filter="url(#shadow)">
               <rect x="715.6" y="120.0" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="727.6" y="132.0" width="171.2" height="38" rx="9" fill="#dce9df"/>
+
               <text x="813.1999999999999" y="159.0" text-anchor="middle" class="key">应用程序</text>
               <path d="M787.9999999999999 200.325L762.8 236.325L787.9999999999999 272.325M838.4 200.325L863.5999999999999 236.325L838.4 272.325M826.1999999999999 191.725L800.1999999999999 280.925" fill="none" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
               <text x="813.1999999999999" y="315.5" text-anchor="middle" class="body">完成洗衣、刹车等具体功</text><text x="813.1999999999999" y="335.5" text-anchor="middle" class="body">能</text>
             </g><g filter="url(#shadow)">
               <rect x="928.8" y="120.0" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="940.8" y="132.0" width="171.2" height="38" rx="9" fill="#f1dfb9"/>
+
               <text x="1026.3999999999999" y="159.0" text-anchor="middle" class="key">专用</text>
               <rect x="973.7999999999998" y="198.125" width="105.1" height="76.3" rx="7.2" fill="#f2cda8" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <rect x="986.7999999999998" y="211.825" width="59.8" height="49.0" rx="3.6" fill="#dce9ef" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1063.1" cy="224.125" r="6.5" fill="#bd4632"/><circle cx="1063.1" cy="248.52499999999998" r="6.5" fill="#d9aa48"/>
@@ -54,6 +60,7 @@
             </g><g filter="url(#shadow)">
               <rect x="182.6" y="396.5" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="194.6" y="408.5" width="171.2" height="38" rx="9" fill="#f2cda8"/>
+
               <text x="280.20000000000005" y="435.5" text-anchor="middle" class="key">可裁剪</text>
               <circle cx="260.80000000000007" cy="512.825" r="27.4" fill="#d9aa48" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="260.80000000000007" cy="512.825" r="9.4" fill="#fff" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="307.6" cy="530.125" r="20.9" fill="#dce9ef" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="307.6" cy="530.125" r="7.2" fill="#fff" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -61,6 +68,7 @@
             </g><g filter="url(#shadow)">
               <rect x="395.8" y="396.5" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="407.8" y="408.5" width="171.2" height="38" rx="9" fill="#dce9ef"/>
+
               <text x="493.4" y="435.5" text-anchor="middle" class="key">小体积低功耗</text>
               <rect x="458.79999999999995" y="478.225" width="69.1" height="69.1" rx="7.2" fill="#d9aa48" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <rect x="475.4" y="494.82500000000005" width="36.0" height="36.0" rx="4.3" fill="#fff" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M448.79999999999995 491.225L458.79999999999995 491.225" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M448.79999999999995 512.825L458.79999999999995 512.825" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M448.79999999999995 534.4250000000001L458.79999999999995 534.4250000000001" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M528.0 491.225L538.0 491.225" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M528.0 512.825L538.0 512.825" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M528.0 534.4250000000001L538.0 534.4250000000001" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M471.79999999999995 468.225L471.79999999999995 478.225" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M493.4 468.225L493.4 478.225" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M515.0 468.225L515.0 478.225" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M471.79999999999995 547.4250000000001L471.79999999999995 557.4250000000001" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M493.4 547.4250000000001L493.4 557.4250000000001" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M515.0 547.4250000000001L515.0 557.4250000000001" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -68,6 +76,7 @@
             </g><g filter="url(#shadow)">
               <rect x="609.0" y="396.5" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="621.0" y="408.5" width="171.2" height="38" rx="9" fill="#e8ddd0"/>
+
               <text x="706.6" y="435.5" text-anchor="middle" class="key">高可靠</text>
               <path d="M657.6 530.125V509.92500000000007L676.4 486.225H731.8000000000001L753.4 509.92500000000007V530.125Z" fill="#f2cda8" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="676.4" cy="532.225" r="10.8" fill="#173f61"/><circle cx="735.4" cy="532.225" r="10.8" fill="#173f61"/><path d="M685.0 490.52500000000003L695.8000000000001 509.92500000000007H732.5L722.4 490.52500000000003Z" fill="#dce9ef" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -75,12 +84,14 @@
             </g><g filter="url(#shadow)">
               <rect x="822.2" y="396.5" width="195.2" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="834.2" y="408.5" width="171.2" height="38" rx="9" fill="#dce9df"/>
+
               <text x="919.8" y="435.5" text-anchor="middle" class="key">软件固化</text>
               <ellipse cx="919.8" cy="494.82500000000005" rx="34.6" ry="11.5" fill="#dce9ef" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M885.1999999999999 494.82500000000005V534.4250000000001C885.1999999999999 549.5250000000001 954.4 549.5250000000001 954.4 534.4250000000001V494.82500000000005" fill="#dce9ef" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M885.1999999999999 515.0250000000001C885.1999999999999 530.125 954.4 530.125 954.4 515.0250000000001" fill="none" stroke="#173f61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
               <text x="919.8" y="592.0" text-anchor="middle" class="body">程序烧进芯片，不随意修</text><text x="919.8" y="612.0" text-anchor="middle" class="body">改</text>
             </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">四个组成部件共同运行；专用、裁剪、小省、可靠、固化五项要求约束设计</text>
       <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
       <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">组成：处理器、外围、OS、程序；特点：专、裁、小省、可靠、固化</text>
     </svg>

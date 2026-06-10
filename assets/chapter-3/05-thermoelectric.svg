@@ -59,4 +59,7 @@
     <text x="967" y="434" text-anchor="middle" style="font:700 20px 'KaiTi';fill:#fff">接线盒：接表</text>
     <text x="967" y="511" text-anchor="middle" class="body">温差越明显，热电势越明显</text>
   </g>
+  <path d="M785 356 H807" class="arrow"/>
+  <text x="797" y="335" text-anchor="middle" class="tiny">对应组成</text>
+  <text x="600" y="625" text-anchor="middle" class="body">关系：两种金属组成热电极 → 保护管伸入高温处 → 接线盒连接仪表 → 温差转成电压</text>
 </svg>

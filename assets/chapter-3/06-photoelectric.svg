@@ -77,4 +77,7 @@
     <text x="1034" y="467" text-anchor="middle" class="label">有光开 / 无光关</text>
     <text x="1034" y="500" text-anchor="middle" class="tiny">例：路灯自动点亮</text>
   </g>
+  <path d="M182 584V612 M395 584V612 M608 584V612 M821 584V612 M1034 584V612" stroke="#68747b" stroke-width="1.7" stroke-dasharray="6 5"/>
+  <path d="M182 612H1034" stroke="#68747b" stroke-width="1.7" stroke-dasharray="6 5"/>
+  <text x="608" y="635" text-anchor="middle" class="body">共同关系：都是把“光的传播或变化”转成电信号，只是观察光的方式不同</text>
 </svg>

@@ -63,4 +63,7 @@
     <text x="965" y="504" text-anchor="middle" style="font:700 20px 'KaiTi';fill:#fff">探伤：找裂纹</text>
     <text x="965" y="552" text-anchor="middle" class="tiny">运动物体还会产生多普勒效应</text>
   </g>
+  <path d="M780 359 H802" class="arrow"/>
+  <text x="791" y="337" text-anchor="middle" class="tiny">同一回声原理用于</text>
+  <text x="600" y="624" text-anchor="middle" class="body">关系：压电晶片发声 → 遇界面反射 → 同一晶片收声 → 计往返时间 → 测距离、成像或探伤</text>
 </svg>

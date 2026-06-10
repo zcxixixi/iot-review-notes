@@ -57,4 +57,6 @@
     <text x="953" y="515" text-anchor="middle" class="label">简单，但中心最关键</text>
     <text x="953" y="548" text-anchor="middle" class="tiny">中心故障可能全网受影响</text>
   </g>
+  <path d="M247 588V611 M600 588V611 M953 588V611 M247 611H953" stroke="#68747b" stroke-width="1.7" stroke-dasharray="6 5"/>
+  <text x="600" y="635" text-anchor="middle" class="body">同一条传感数据，用三种组织关系送往汇聚点：互相转、分层报、直接报</text>
 </svg>

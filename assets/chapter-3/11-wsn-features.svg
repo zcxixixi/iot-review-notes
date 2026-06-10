@@ -82,4 +82,8 @@
     <text x="835" y="553" text-anchor="middle" class="tiny">采集</text><text x="915" y="553" text-anchor="middle" class="tiny">融合</text><text x="995" y="553" text-anchor="middle" class="tiny">转发</text><text x="1075" y="568" text-anchor="middle" class="tiny">报警</text>
     <text x="953" y="596" text-anchor="middle" class="tiny">共同采集、处理、转发</text>
   </g>
+  <path d="M418 245 H426" class="arrow"/><path d="M771 245 H779" class="arrow"/>
+  <path d="M1125 245 H1143 V370 H64 V496 H73" class="arrow"/>
+  <path d="M418 496 H426" class="arrow"/><path d="M771 496 H779" class="arrow"/>
+  <text x="600" y="625" text-anchor="middle" class="body">同一次森林火警：大量部署 → 自动组网 → 节点变化 → 绕路可靠传输 → 融合温度数据 → 协作发出报警</text>
 </svg>

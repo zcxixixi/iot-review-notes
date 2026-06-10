@@ -17,9 +17,11 @@
       <text x="85" y="49" class="title">1-2 物联网四大特征</text>
       <text x="87" y="78" class="sub">智慧农场从感知土壤到自动浇水的全过程</text>
       <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M593.0 249.2H605.0" class="arrow"/><path d="M866.5 381.5H1144V387.5H333.5V392.5" class="arrow"/><path d="M593.0 525.8H605.0" class="arrow"/>
       <g filter="url(#shadow)">
               <rect x="76.0" y="120.0" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="88.0" y="132.0" width="491.0" height="38" rx="9" fill="#f2cda8"/>
+              <circle cx="104.0" cy="151.0" r="15" fill="#bd4632"/><text x="104.0" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">1</text>
               <text x="333.5" y="159.0" text-anchor="middle" class="key">全面感知</text>
               <path d="M279.4 236.325Q333.5 187.125 387.6 236.325Q333.5 285.525 279.4 236.325Z" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="333.5" cy="236.325" r="19.7" fill="#d9aa48" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="333.5" cy="236.325" r="7.4" fill="#173f61"/>
@@ -27,6 +29,7 @@
             </g><g filter="url(#shadow)">
               <rect x="609.0" y="120.0" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="621.0" y="132.0" width="491.0" height="38" rx="9" fill="#dce9ef"/>
+              <circle cx="637.0" cy="151.0" r="15" fill="#bd4632"/><text x="637.0" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">2</text>
               <text x="866.5" y="159.0" text-anchor="middle" class="key">可靠传送</text>
               <path d="M817.3 240.42499999999998Q866.5 183.02499999999998 915.7 240.42499999999998M835.3 256.025Q866.5 218.325 897.7 256.025M851.7 270.72499999999997Q866.5 252.725 881.3 270.72499999999997" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="866.5" cy="282.22499999999997" r="5.7" fill="#bd4632"/>
@@ -34,6 +37,7 @@
             </g><g filter="url(#shadow)">
               <rect x="76.0" y="396.5" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="88.0" y="408.5" width="491.0" height="38" rx="9" fill="#e8ddd0"/>
+              <circle cx="104.0" cy="427.5" r="15" fill="#bd4632"/><text x="104.0" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">3</text>
               <text x="333.5" y="435.5" text-anchor="middle" class="key">智能处理</text>
               <path d="M323.7 559.5250000000001C270.4 548.9250000000001 282.7 510.32500000000005 298.2 503.82500000000005C278.6 470.225 321.2 454.62500000000006 335.1 474.32500000000005C352.4 452.92500000000007 392.5 475.12500000000006 373.7 503.02500000000003C399.1 521.0250000000001 382.7 555.4250000000001 349.1 554.625Z" fill="#f2cda8" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M333.5 477.52500000000003V547.225M304.0 497.225Q331.0 512.0250000000001 309.7 531.725M365.5 501.32500000000005Q339.2 516.125 361.4 535.825" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -41,12 +45,14 @@
             </g><g filter="url(#shadow)">
               <rect x="609.0" y="396.5" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
               <rect x="621.0" y="408.5" width="491.0" height="38" rx="9" fill="#dce9df"/>
+              <circle cx="637.0" cy="427.5" r="15" fill="#bd4632"/><text x="637.0" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">4</text>
               <text x="866.5" y="435.5" text-anchor="middle" class="key">综合应用</text>
               <path d="M814.8 557.125V502.12500000000006L846.0 520.225V502.12500000000006L878.0 520.225V502.12500000000006L916.5 522.625V557.125Z" fill="#f2cda8" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M893.6 498.92500000000007V462.82500000000005H909.1V507.12500000000006" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <rect x="832.9" y="533.325" width="18.0" height="23.8" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="862.4" y="533.325" width="18.0" height="23.8" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
               <text x="866.5" y="612.0" text-anchor="middle" class="body">农场系统自动打开水泵</text>
             </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">智慧农场闭环：感知土壤 → 网络送数 → AI判断 → 水泵行动</text>
       <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
       <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">感、传、智、用：先知道，再送达，再思考，最后行动</text>
     </svg>

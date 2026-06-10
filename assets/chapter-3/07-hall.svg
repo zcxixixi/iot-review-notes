@@ -61,4 +61,7 @@
     </g>
     <text x="930" y="535" text-anchor="middle" class="body">翻盖熄屏 · 电机测速</text>
   </g>
+  <path d="M710 359 H735" class="arrow"/>
+  <text x="722" y="338" text-anchor="middle" class="tiny">输出电压可用于</text>
+  <text x="600" y="624" text-anchor="middle" class="body">关系：电流 + 磁场 → 侧面霍尔电压 → 电压随被测量变化 → 得到电流、位置、位移或转速</text>
 </svg>
