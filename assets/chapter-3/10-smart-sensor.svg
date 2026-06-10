@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="3-10 智能传感器：感官旁边多了一颗“大脑”">
+  <defs>
+    <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#bd4632"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#173f61" flood-opacity=".1"/>
+    </filter>
+    <style>
+      text { font-family:"KaiTi","STKaiti","Songti SC",serif; fill:#24313d; }
+      .title { font-size:32px;font-weight:700;fill:#173f61; }
+      .sub { font-size:17px;fill:#68747b; }
+      .key { font-size:22px;font-weight:700;fill:#bd4632; }
+      .label { font-size:20px;font-weight:700;fill:#173f61; }
+      .body { font-size:17px;fill:#24313d; }
+      .tiny { font-size:14px;fill:#68747b; }
+      .box { fill:#fffdf8;stroke:#173f61;stroke-width:2.2; }
+      .soft { fill:#dce9ef;stroke:#173f61;stroke-width:2; }
+      .wire { fill:none;stroke:#173f61;stroke-width:3;stroke-linecap:round;stroke-linejoin:round; }
+      .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="720" rx="24" fill="#fbf7ee"/>
+  <rect width="1200" height="720" rx="24" fill="url(#lines)" opacity=".82"/>
+  <line x1="58" y1="0" x2="58" y2="720" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+  <text x="88" y="55" class="title">3-10 智能传感器：感官旁边多了一颗“大脑”</text>
+  <text x="90" y="84" class="sub">它不只测量，还能计算、判断、存储、通信和自我维护</text>
+  <path d="M86 103 C350 99 780 107 1114 102" class="wire" stroke-width="1.5" opacity=".35"/>
+  <rect x="82" y="648" width="1036" height="48" rx="12" fill="#173f61"/>
+  <text x="600" y="680" text-anchor="middle" style="font:700 21px 'KaiTi','STKaiti',serif;fill:#fffdf8">主流程：感知 → 转换 → 处理 → 输出；附加能力：自检、校准、补偿、诊断</text>
+
+  <g filter="url(#shadow)">
+    <rect x="82" y="137" width="704" height="445" rx="18" class="box"/>
+    <text x="434" y="175" text-anchor="middle" class="key">四个部件连成一条工作线</text>
+    <rect x="113" y="235" width="130" height="120" rx="14" fill="#f2cda8" stroke="#173f61" stroke-width="2"/>
+    <path d="M145 302 Q178 244 211 302" class="wire"/><text x="178" y="338" text-anchor="middle" class="label">敏感元件</text>
+    <rect x="287" y="235" width="130" height="120" rx="14" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <path d="M313 282 Q332 252 351 282 T389 282" class="wire"/><text x="352" y="338" text-anchor="middle" class="label">信号处理</text>
+    <rect x="461" y="235" width="130" height="120" rx="14" fill="#d9aa48" stroke="#173f61" stroke-width="2"/>
+    <text x="526" y="290" text-anchor="middle" class="label">CPU</text><text x="526" y="321" text-anchor="middle" class="tiny">计算 / 判断 / 存储</text>
+    <rect x="635" y="235" width="120" height="120" rx="14" fill="#739477" stroke="#173f61" stroke-width="2"/>
+    <path d="M662 285 Q695 250 728 285 M676 305 Q695 285 714 305" stroke="#fff" stroke-width="3" fill="none"/>
+    <text x="695" y="338" text-anchor="middle" style="font:700 19px 'KaiTi';fill:#fff">通信接口</text>
+    <path d="M249 295 H277 M423 295 H451 M597 295 H625" class="arrow"/>
+    <text x="434" y="411" text-anchor="middle" class="label">温度过高？自己判断并直接报警</text>
+    <rect x="292" y="450" width="284" height="60" rx="12" fill="#bd4632"/>
+    <text x="434" y="488" text-anchor="middle" style="font:700 22px 'KaiTi';fill:#fff">32℃ → 超阈值 → 报警！</text>
+
+    <rect x="826" y="137" width="291" height="445" rx="18" class="box"/>
+    <text x="971" y="175" text-anchor="middle" class="key">四种“自我维护”</text>
+    <rect x="859" y="219" width="100" height="95" rx="12" fill="#f2cda8" stroke="#173f61" stroke-width="2"/>
+    <text x="909" y="257" text-anchor="middle" class="label">自检</text><text x="909" y="284" text-anchor="middle" class="tiny">我正常吗？</text>
+    <rect x="983" y="219" width="100" height="95" rx="12" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <text x="1033" y="257" text-anchor="middle" class="label">校准</text><text x="1033" y="284" text-anchor="middle" class="tiny">对准标准</text>
+    <rect x="859" y="350" width="100" height="95" rx="12" fill="#739477" stroke="#173f61" stroke-width="2"/>
+    <text x="909" y="388" text-anchor="middle" style="font:700 20px 'KaiTi';fill:#fff">补偿</text><text x="909" y="415" text-anchor="middle" style="font:14px 'KaiTi';fill:#fff">修正误差</text>
+    <rect x="983" y="350" width="100" height="95" rx="12" fill="#d9aa48" stroke="#173f61" stroke-width="2"/>
+    <text x="1033" y="388" text-anchor="middle" class="label">诊断</text><text x="1033" y="415" text-anchor="middle" class="tiny">哪里坏了？</text>
+    <text x="971" y="516" text-anchor="middle" class="body">普通传感器只有感官</text>
+    <text x="971" y="545" text-anchor="middle" class="label">智能传感器 = 感官 + 大脑</text>
+  </g>
+</svg>

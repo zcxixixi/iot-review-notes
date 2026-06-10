@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="3-5 热电效应：温差怎样变成电压？">
+  <defs>
+    <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#bd4632"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#173f61" flood-opacity=".1"/>
+    </filter>
+    <style>
+      text { font-family:"KaiTi","STKaiti","Songti SC",serif; fill:#24313d; }
+      .title { font-size:32px;font-weight:700;fill:#173f61; }
+      .sub { font-size:17px;fill:#68747b; }
+      .key { font-size:22px;font-weight:700;fill:#bd4632; }
+      .label { font-size:20px;font-weight:700;fill:#173f61; }
+      .body { font-size:17px;fill:#24313d; }
+      .tiny { font-size:14px;fill:#68747b; }
+      .box { fill:#fffdf8;stroke:#173f61;stroke-width:2.2; }
+      .soft { fill:#dce9ef;stroke:#173f61;stroke-width:2; }
+      .wire { fill:none;stroke:#173f61;stroke-width:3;stroke-linecap:round;stroke-linejoin:round; }
+      .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="720" rx="24" fill="#fbf7ee"/>
+  <rect width="1200" height="720" rx="24" fill="url(#lines)" opacity=".82"/>
+  <line x1="58" y1="0" x2="58" y2="720" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+  <text x="88" y="55" class="title">3-5 热电效应：温差怎样变成电压？</text>
+  <text x="90" y="84" class="sub">场景：两根不同金属线伸进炼钢炉，替人测量上千摄氏度</text>
+  <path d="M86 103 C350 99 780 107 1114 102" class="wire" stroke-width="1.5" opacity=".35"/>
+  <rect x="82" y="648" width="1036" height="48" rx="12" fill="#173f61"/>
+  <text x="600" y="680" text-anchor="middle" style="font:700 21px 'KaiTi','STKaiti',serif;fill:#fffdf8">口诀：两种金属、两个接点、两个温度，最后产生热电势</text>
+
+  <g filter="url(#shadow)">
+    <rect x="87" y="139" width="690" height="440" rx="18" class="box"/>
+    <text x="432" y="177" text-anchor="middle" class="key">闭合回路：热端 ≠ 冷端</text>
+    <path d="M183 281 C230 226 319 226 358 281 V459 H183Z" fill="#bd4632" opacity=".18" stroke="#173f61" stroke-width="2"/>
+    <path d="M210 420 C205 350 246 346 232 287 C286 324 300 373 274 420Z" fill="#bd4632"/>
+    <text x="270" y="481" text-anchor="middle" class="label">炼钢炉 · 热端</text>
+    <circle cx="303" cy="303" r="12" fill="#d9aa48" stroke="#173f61" stroke-width="2"/>
+    <path d="M303 303 C440 260 494 239 635 256" stroke="#bd4632" stroke-width="7" fill="none"/>
+    <path d="M303 303 C433 356 500 404 635 398" stroke="#173f61" stroke-width="7" fill="none"/>
+    <rect x="622" y="234" width="102" height="190" rx="12" fill="#dce9ef" stroke="#173f61" stroke-width="3"/>
+    <circle cx="673" cy="281" r="28" fill="#fff" stroke="#173f61" stroke-width="2"/>
+    <path d="M673 281 L690 267" class="wire"/>
+    <text x="673" y="348" text-anchor="middle" class="label">电压表</text>
+    <text x="673" y="380" text-anchor="middle" class="tiny">冷端 / 接线盒</text>
+    <text x="440" y="223" text-anchor="middle" class="body">金属 A</text>
+    <text x="449" y="421" text-anchor="middle" class="body">金属 B</text>
+
+    <rect x="817" y="139" width="300" height="440" rx="18" class="box"/>
+    <text x="967" y="177" text-anchor="middle" class="key">热电偶三件套</text>
+    <rect x="872" y="220" width="190" height="55" rx="10" fill="#f2cda8" stroke="#173f61" stroke-width="2"/>
+    <text x="967" y="254" text-anchor="middle" class="label">热电极：感温</text>
+    <rect x="872" y="310" width="190" height="55" rx="10" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <text x="967" y="344" text-anchor="middle" class="label">保护管：护线</text>
+    <rect x="872" y="400" width="190" height="55" rx="10" fill="#739477" stroke="#173f61" stroke-width="2"/>
+    <text x="967" y="434" text-anchor="middle" style="font:700 20px 'KaiTi';fill:#fff">接线盒：接表</text>
+    <text x="967" y="511" text-anchor="middle" class="body">温差越明显，热电势越明显</text>
+  </g>
+</svg>

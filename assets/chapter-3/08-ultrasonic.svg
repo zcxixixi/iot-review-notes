@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="3-8 超声波传感器：像蝙蝠一样测距离">
+  <defs>
+    <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#bd4632"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#173f61" flood-opacity=".1"/>
+    </filter>
+    <style>
+      text { font-family:"KaiTi","STKaiti","Songti SC",serif; fill:#24313d; }
+      .title { font-size:32px;font-weight:700;fill:#173f61; }
+      .sub { font-size:17px;fill:#68747b; }
+      .key { font-size:22px;font-weight:700;fill:#bd4632; }
+      .label { font-size:20px;font-weight:700;fill:#173f61; }
+      .body { font-size:17px;fill:#24313d; }
+      .tiny { font-size:14px;fill:#68747b; }
+      .box { fill:#fffdf8;stroke:#173f61;stroke-width:2.2; }
+      .soft { fill:#dce9ef;stroke:#173f61;stroke-width:2; }
+      .wire { fill:none;stroke:#173f61;stroke-width:3;stroke-linecap:round;stroke-linejoin:round; }
+      .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="720" rx="24" fill="#fbf7ee"/>
+  <rect width="1200" height="720" rx="24" fill="url(#lines)" opacity=".82"/>
+  <line x1="58" y1="0" x2="58" y2="720" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+  <text x="88" y="55" class="title">3-8 超声波传感器：像蝙蝠一样测距离</text>
+  <text x="90" y="84" class="sub">核心：同一块压电晶片既能发射，也能接收回声</text>
+  <path d="M86 103 C350 99 780 107 1114 102" class="wire" stroke-width="1.5" opacity=".35"/>
+  <rect x="82" y="648" width="1036" height="48" rx="12" fill="#173f61"/>
+  <text x="600" y="680" text-anchor="middle" style="font:700 21px 'KaiTi','STKaiti',serif;fill:#fffdf8">流程：发射 → 反射 → 接收 → 计时；距离 δ = ct / 2</text>
+
+  <g filter="url(#shadow)">
+    <rect x="83" y="136" width="690" height="445" rx="18" class="box"/>
+    <text x="428" y="174" text-anchor="middle" class="key">为什么除以 2？声音走了一个来回</text>
+    <rect x="127" y="264" width="102" height="120" rx="18" fill="#dce9ef" stroke="#173f61" stroke-width="3"/>
+    <circle cx="178" cy="307" r="26" fill="#fff" stroke="#173f61" stroke-width="2"/>
+    <text x="178" y="359" text-anchor="middle" class="label">探头</text>
+    <path d="M238 295 Q350 212 461 295" class="arrow"/>
+    <path d="M461 346 Q350 433 238 346" class="arrow"/>
+    <rect x="468" y="227" width="105" height="190" rx="12" fill="#f2cda8" stroke="#173f61" stroke-width="3"/>
+    <text x="520" y="327" text-anchor="middle" class="label">障碍物</text>
+    <path d="M260 464 H550" class="wire"/>
+    <path d="M260 450 V478 M550 450 V478" class="wire"/>
+    <text x="405" y="502" text-anchor="middle" class="label">单程距离 δ</text>
+    <rect x="601" y="232" width="128" height="177" rx="12" fill="#fff" stroke="#173f61" stroke-width="2"/>
+    <text x="665" y="276" text-anchor="middle" class="body">声速 c</text>
+    <text x="665" y="318" text-anchor="middle" class="body">往返 t</text>
+    <text x="665" y="369" text-anchor="middle" class="key">ct / 2</text>
+
+    <rect x="813" y="136" width="304" height="445" rx="18" class="box"/>
+    <text x="965" y="174" text-anchor="middle" class="key">三个熟悉场景</text>
+    <rect x="847" y="210" width="236" height="85" rx="12" fill="#f2cda8" stroke="#173f61" stroke-width="2"/>
+    <path d="M875 267 H924 L946 240 L970 267 H1035" class="wire"/>
+    <text x="965" y="284" text-anchor="middle" class="label">倒车雷达：测距离</text>
+    <rect x="847" y="320" width="236" height="85" rx="12" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <path d="M884 380 Q930 333 976 380 Q1000 350 1034 380" class="wire"/>
+    <text x="965" y="394" text-anchor="middle" class="label">B 超：看体内</text>
+    <rect x="847" y="430" width="236" height="85" rx="12" fill="#739477" stroke="#173f61" stroke-width="2"/>
+    <path d="M881 476 H1048 M958 456 L974 496" stroke="#fff" stroke-width="3"/>
+    <text x="965" y="504" text-anchor="middle" style="font:700 20px 'KaiTi';fill:#fff">探伤：找裂纹</text>
+    <text x="965" y="552" text-anchor="middle" class="tiny">运动物体还会产生多普勒效应</text>
+  </g>
+</svg>

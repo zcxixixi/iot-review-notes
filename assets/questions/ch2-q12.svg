@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="2-12 RFID 三类频段">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">2-12 RFID 三类频段</text>
+      <text x="87" y="78" class="sub">距离越来越远，速度越来越快，应用也越来越“大”</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <text x="244.66666666666666" y="159.0" text-anchor="middle" class="key">低频 LF</text>
+              <path d="M183.66666666666666 406.8Q224.66666666666666 338.8 287.66666666666663 374.8L307.66666666666663 348.8V418.8H183.66666666666666Z" fill="#f2cda8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="287.66666666666663" cy="372.8" r="5" fill="#173f61"/><path d="M209.66666666666666 414.8V438.8M272.66666666666663 414.8V438.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="244.66666666666666" y="612.0" text-anchor="middle" class="body">＜0.1m，慢：动物耳标</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="132.0" width="313.3" height="38" rx="9" fill="#dce9ef"/>
+              <text x="600.0" y="159.0" text-anchor="middle" class="key">高频 HF</text>
+              <rect x="546.0" y="314.8" width="108" height="124" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="566.0" y="333.8" width="68" height="105" fill="#fff" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="618.0" cy="388.8" r="5" fill="#bd4632"/>
+              <text x="600.0" y="612.0" text-anchor="middle" class="body">＜1m，中速：门禁和票证</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="132.0" width="313.3" height="38" rx="9" fill="#e8ddd0"/>
+              <text x="955.3333333333333" y="159.0" text-anchor="middle" class="key">超高频/微波</text>
+              <path d="M887.3333333333333 400.8V372.8L913.3333333333333 339.8H990.3333333333333L1020.3333333333333 372.8V400.8Z" fill="#f2cda8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="913.3333333333333" cy="403.8" r="15" fill="#173f61"/><circle cx="995.3333333333333" cy="403.8" r="15" fill="#173f61"/><path d="M925.3333333333333 345.8L940.3333333333333 372.8H991.3333333333333L977.3333333333333 345.8Z" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="612.0" text-anchor="middle" class="body">＞1m，快：车辆与仓储物流</text>
+            </g>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">低频近且慢，高频门禁票，超微远又快</text>
+    </svg>

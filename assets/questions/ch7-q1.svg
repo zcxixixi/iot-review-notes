@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="7-1 IOT-NS 与 IOT-IS">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">7-1 IOT-NS 与 IOT-IS</text>
+      <text x="87" y="78" class="sub">扫到商品编号后，先查电话簿，再去档案室</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <text x="244.66666666666666" y="159.0" text-anchor="middle" class="key">标签 ID / EPC</text>
+              <path d="M192.66666666666666 348.8H296.66666666666663V404.8H192.66666666666666Z" fill="#f2cda8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="217.66666666666666" cy="376.8" r="13" fill="#bd4632"/>
+        <path d="M239.66666666666666 367.8H280.66666666666663M239.66666666666666 386.8H270.66666666666663" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="244.66666666666666" y="612.0" text-anchor="middle" class="body">只有物品编号，没有完整资料</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="132.0" width="313.3" height="38" rx="9" fill="#dce9ef"/>
+              <text x="600.0" y="159.0" text-anchor="middle" class="key">IOT-NS</text>
+              <path d="M534.0 321.8H650.0V431.8H534.0Z" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M560.0 321.8V431.8M650.0 341.8H669.0M650.0 376.8H669.0M650.0 411.8H669.0" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M580.0 354.8H627.0M580.0 381.8H618.0M580.0 408.8H631.0" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="600.0" y="612.0" text-anchor="middle" class="body">像电话簿：编号 → 服务器地址</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="132.0" width="313.3" height="38" rx="9" fill="#e8ddd0"/>
+              <text x="955.3333333333333" y="159.0" text-anchor="middle" class="key">IOT-IS</text>
+              <path d="M903.3333333333333 310.8H982.3333333333333L1007.3333333333333 335.8V442.8H903.3333333333333Z" fill="#fff" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M982.3333333333333 310.8V335.8H1007.3333333333333M927.3333333333333 358.8H984.3333333333333M927.3333333333333 388.8H984.3333333333333M927.3333333333333 418.8H970.3333333333333" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="612.0" text-anchor="middle" class="body">像档案室：存储并发布详细信息</text>
+            </g>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">NS 负责找，IS 负责存</text>
+    </svg>

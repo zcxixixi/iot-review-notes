@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="2-2 六类自动识别技术">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">2-2 六类自动识别技术</text>
+      <text x="87" y="78" class="sub">机器拥有六种认物方式</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <text x="244.66666666666666" y="159.0" text-anchor="middle" class="key">条码</text>
+              <rect x="191.36666666666667" y="188.725" width="106.6" height="95.1" fill="#fff" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M207.76666666666665 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="4.1"/><path d="M218.46666666666667 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="1.6"/><path d="M227.46666666666667 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="5.7"/><path d="M240.56666666666666 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="2.5"/><path d="M251.26666666666665 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="4.9"/><path d="M263.56666666666666 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="1.6"/><path d="M274.96666666666664 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="4.9"/><path d="M284.06666666666666 199.42499999999998V273.22499999999997" stroke="#173f61" stroke-width="2.5"/>
+              <text x="244.66666666666666" y="335.5" text-anchor="middle" class="body">超市扫码认商品</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="120.0" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="132.0" width="313.3" height="38" rx="9" fill="#dce9ef"/>
+              <text x="600.0" y="159.0" text-anchor="middle" class="key">RFID</text>
+              <path d="M549.2 215.02499999999998L605.7 189.625L650.8 234.725L593.4 283.925L549.2 239.625Z" fill="#f2cda8" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="573.8" cy="233.825" r="6.6" fill="#fff" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M601.6 226.52499999999998Q624.6 206.825 643.5 228.125M609.8 238.825Q625.4 225.625 637.7 237.92499999999998" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="600.0" y="335.5" text-anchor="middle" class="body">隔空读取电子标签</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="120.0" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="132.0" width="313.3" height="38" rx="9" fill="#e8ddd0"/>
+              <text x="955.3333333333333" y="159.0" text-anchor="middle" class="key">卡识别</text>
+              <rect x="902.0333333333333" y="201.02499999999998" width="106.6" height="70.5" rx="8.2" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="918.4333333333333" y="226.52499999999998" width="28.7" height="20.5" rx="3.3" fill="#d9aa48" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M959.4333333333333 242.02499999999998H992.2333333333332" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="335.5" text-anchor="middle" class="body">门禁卡 / 银行卡</text>
+            </g><g filter="url(#shadow)">
+              <rect x="76.0" y="396.5" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="408.5" width="313.3" height="38" rx="9" fill="#dce9df"/>
+              <text x="244.66666666666666" y="435.5" text-anchor="middle" class="key">语音识别</text>
+              <rect x="224.96666666666667" y="465.225" width="39.4" height="68.9" rx="19.7" fill="#f2cda8" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M205.26666666666665 511.225A39.4 39.4 0 0 0 284.06666666666666 511.225M244.66666666666666 550.5250000000001V566.125M220.06666666666666 566.125H269.26666666666665" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="244.66666666666666" y="612.0" text-anchor="middle" class="body">听懂你说的话</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="396.5" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="408.5" width="313.3" height="38" rx="9" fill="#f1dfb9"/>
+              <text x="600.0" y="435.5" text-anchor="middle" class="key">OCR</text>
+              <path d="M552.4 467.725H647.6V557.9250000000001H552.4Z" fill="#fff" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="600.0" y="533.325" text-anchor="middle" style="font:700 57.4px Georgia;fill:#173f61">A</text><path d="M541.0 455.42500000000007H567.2M541.0 455.42500000000007V481.62500000000006M659.0 570.225H632.8M659.0 570.225V544.0250000000001" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="600.0" y="612.0" text-anchor="middle" class="body">把纸上文字读进电脑</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="396.5" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="408.5" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <text x="955.3333333333333" y="435.5" text-anchor="middle" class="key">生物识别</text>
+              <path d="M910.2333333333332 543.125C887.2333333333332 467.725 1019.3333333333333 449.725 1003.7333333333332 529.225
+        M923.3333333333333 553.825C905.3333333333333 493.92500000000007 999.6333333333332 471.02500000000003 990.6333333333332 538.225
+        M938.9333333333333 558.725C927.4333333333333 509.52500000000003 983.2333333333332 496.42500000000007 977.4333333333333 549.725
+        M955.3333333333333 559.5250000000001C948.7333333333332 522.625 966.8333333333333 516.125 964.3333333333333 552.225" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="612.0" text-anchor="middle" class="body">指纹 / 人脸确认身份</text>
+            </g>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">条、射、卡、语、光、生</text>
+    </svg>
