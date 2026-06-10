@@ -397,25 +397,25 @@
           
           <div class="questions"><article class="question" data-search="1. 全球卫星导航系统">
               <h3>1. 全球卫星导航系统</h3>
-              <div class="answer"><aside class="memory"><span>速记</span><p><strong>美 GPS、俄 GLONASS、欧 GALILEO、中 BDS（北斗）</strong></p></aside><p>四者都能利用卫星信号为用户提供位置、速度和时间信息。</p></div>
+              <div class="answer"><p><strong>先理解：全球卫星导航系统就是“天上的定位基站”。</strong> 卫星不断广播自己的位置和时间，接收机根据多颗卫星信号计算用户的位置。 世界上主要有四大全球卫星导航系统：</p><aside class="memory"><span>速记</span><p><strong>美 GPS、俄 GLONASS、欧 GALILEO、中 BDS（北斗）</strong></p></aside><p>它们都能提供定位、导航和授时服务。 <strong>例子：</strong>手机地图导航、汽车导航、共享单车定位、无人机航线控制都可以使用卫星导航系统。</p><aside class="memory"><span>速记</span><p><strong>记忆：美国 GPS、俄罗斯格洛纳斯、欧洲伽利略、中国北斗。</strong></p></aside></div>
             </article><article class="question" data-search="2. 室内定位技术">
               <h3>2. 室内定位技术</h3>
-              <div class="answer"><p>红外、超声波、ZigBee、UWB、RFID、蓝牙、无线局域网。</p><ul><li>红外：由红外标识发射信号，室内光电传感器接收定位。</li><li>超声波：根据发射波与回波的时间差测距。</li><li>ZigBee、Wi-Fi、蓝牙：主要根据信号强度或链路质量定位。</li><li>UWB：利用极窄脉冲和到达时间差，定位精度较高。</li><li>RFID：通过射频非接触通信实现识别和定位。</li><li>室内定位：需要布设设施，范围小、精度高。</li><li>室外定位：使用卫星或移动网络，范围大、精度相对较低。</li></ul></div>
+              <div class="answer"><p><strong>先理解：卫星信号进入建筑物后会变弱，所以室内定位通常利用室内已有或专门安装的无线设备。</strong> 常见室内定位技术有红外、超声波、ZigBee、UWB、RFID、蓝牙和 Wi-Fi：</p><ul><li>红外：接收红外标识发出的信号，类似电视遥控器，容易被物体遮挡。</li><li>超声波：根据声音传播时间测距，精度较高，但容易受环境影响。</li><li>ZigBee、Wi-Fi、蓝牙：根据不同位置接收到的信号强弱估算位置。</li><li>UWB：根据极窄脉冲的到达时间差定位，精度高，可达到厘米级。</li><li>RFID：通过标签与识读器之间的射频通信判断物品位置。</li><li>室内定位：通常需要提前布设设备，范围较小但精度较高。</li><li>室外定位：主要依靠卫星或移动通信网络，覆盖范围大。</li></ul><p><strong>例子：</strong>商场用蓝牙信标导航到店铺；仓库用 RFID 查找货物；工厂用 UWB 精确定位人员和叉车。</p><aside class="memory"><span>速记</span><p><strong>记忆：室外找卫星，室内看信号；UWB最准，RFID找货。</strong></p></aside></div>
             </article><article class="question" data-search="3. GIS">
               <h3>3. GIS</h3>
-              <div class="answer"><p>GIS 是在计算机软硬件支持下，对地理空间数据进行采集、存储、管理、运算、分析、显示和描述的信息系统，简单说就是“用计算机管理和应用地图”。 功能：地点查找、路线推荐、路况显示、服务检索。</p></div>
+              <div class="answer"><p><strong>先理解：普通地图只能看，GIS 不仅能看，还能查询、计算和分析。</strong> GIS（地理信息系统）是在计算机软硬件支持下，对地理空间数据进行采集、存储、管理、分析和显示的信息系统。简单说，就是“能分析数据的电子地图”。 主要功能包括地点查找、路线规划、路况显示、周边服务查询和空间分析。 <strong>例子：</strong>地图软件不仅显示道路，还能结合当前位置、道路距离和实时拥堵情况，计算出最快路线。</p><aside class="memory"><span>速记</span><p><strong>记忆：GIS = 地图 + 数据 + 分析。</strong></p></aside></div>
             </article><article class="question" data-search="4. GPS 组成">
               <h3>4. GPS 组成</h3>
-              <div class="answer"><aside class="memory"><span>速记</span><p><strong>卫星发、地面管、接收机算</strong></p></aside><ul><li>空间卫星系统：发送导航报文。</li><li>地面监控系统：监测卫星运行，计算并注入星历，统一时间标准。</li><li>GPS 接收机：接收、放大和处理卫星信号，解译导航报文并计算三维位置。</li></ul></div>
+              <div class="answer"><p><strong>先理解：GPS 要完成定位，需要“卫星发送、地面维护、用户计算”。</strong></p><aside class="memory"><span>速记</span><p><strong>卫星发、地面管、接收机算</strong></p></aside><ul><li>空间卫星系统：不断广播卫星的位置、时间等导航信息。</li><li>地面监控系统：监测和控制卫星，修正轨道、时间等数据，保证信息准确。</li><li>用户接收机：接收多颗卫星信号，根据信号传播时间计算经度、纬度和高度。</li></ul><p><strong>例子：</strong>手机中的 GPS 芯片就是用户接收机。它接收卫星信号并计算位置，再由地图软件显示在地图上。</p><aside class="memory"><span>速记</span><p><strong>注意：GPS 负责算出坐标，地图软件负责把坐标显示出来。</strong></p></aside></div>
             </article><article class="question" data-search="5. 定位技术分类">
               <h3>5. 定位技术分类</h3>
-              <div class="answer"><ul><li>卫星定位：覆盖广，用于室外特别是无通信网络的场合。</li><li>网络定位：包括移动通信网络定位和 WLAN 定位，前者多用于室外，后者多用于室内。</li><li>感知定位：利用 RFID、蓝牙、超声波等，需预设设施，覆盖较小但精度高。</li></ul></div>
+              <div class="answer"><p><strong>先理解：根据使用的“参照物”不同，定位技术可以分为三类。</strong></p><ul><li>卫星定位：以卫星为参照，覆盖范围广，适合室外和没有通信网络的场合。</li><li>网络定位：以移动基站或 Wi-Fi 接入点为参照；基站定位常用于室外，Wi-Fi 定位常用于室内。</li><li>感知定位：利用 RFID、蓝牙、UWB、超声波等设备定位，需要提前布设设施，范围较小但精度较高。</li></ul><p><strong>例子：</strong>荒野导航用北斗/GPS；手机可用基站估算位置；仓库货物定位可用 RFID 或 UWB。</p><aside class="memory"><span>速记</span><p><strong>记忆：卫星管室外，网络看基站，感知管室内。</strong></p></aside></div>
             </article><article class="question" data-search="6. LBS 应用">
               <h3>6. LBS 应用</h3>
-              <div class="answer"><aside class="memory"><span>速记</span><p><strong>娱乐、生活、社交、商业</strong></p></aside><ul><li>休闲娱乐：位置签到、位置游戏。</li><li>生活服务：周边搜索、旅游攻略。</li><li>社交：根据同一时间、地点建立用户关联。</li><li>商业：按位置推送优惠、广告和促销信息。</li></ul></div>
+              <div class="answer"><p><strong>先理解：LBS 就是“知道你在哪里，再为你提供附近的服务”。</strong> LBS（基于位置的服务）先获取用户位置，再结合地图和业务信息提供服务，常见应用有：</p><aside class="memory"><span>速记</span><p><strong>娱乐、生活、社交、商业</strong></p></aside><ul><li>休闲娱乐：位置签到、位置游戏。</li><li>生活服务：搜索附近餐馆、停车场、医院，提供旅游攻略。</li><li>社交：查找附近的人，根据共同地点建立联系。</li><li>商业：根据用户所在位置推送附近店铺的优惠和广告。</li></ul><p><strong>例子：</strong>外卖软件根据当前位置推荐附近商家；打车软件把乘客位置发送给司机；手机到达公司后自动打卡。</p></div>
             </article><article class="question" data-search="7. LBS 核心技术">
               <h3>7. LBS 核心技术</h3>
-              <div class="answer"><aside class="memory"><span>速记</span><p><strong>定位 + GIS + 网络通信</strong></p></aside><p>定位方式包括基于移动终端定位、基于移动网络定位和混合定位；GIS 负责空间信息管理分析，通信网络负责位置数据与服务信息的传输。</p></div>
+              <div class="answer"><p>LBS 要运行，需要三项核心技术：</p><aside class="memory"><span>速记</span><p><strong>定位 + GIS + 网络通信</strong></p></aside><ul><li>定位技术：解决“用户在哪里”，可采用终端定位、网络定位或混合定位。</li><li>GIS 技术：解决“附近有什么、路线怎么走”，负责地图管理和空间分析。</li><li>网络通信技术：解决“信息怎么传”，负责上传位置、发送查询和返回服务结果。</li></ul><p><strong>例子：</strong>使用打车软件时，GPS 获取乘客位置，GIS 规划司机路线，移动网络负责双方位置和订单数据的传输。</p><aside class="memory"><span>速记</span><p><strong>一句话：定位找位置，GIS 查地图，网络传信息。</strong></p></aside></div>
             </article></div>
         </section><section class="chapter" id="chapter-5">
           <header class="chapter-head">
