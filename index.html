@@ -98,9 +98,12 @@
       border-left-color: var(--red); transform: translateX(3px);
     }
 
-    .sidebar-actions { display: flex; gap: 8px; margin-top: auto; }
+    .sidebar-actions {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 8px; margin-top: auto;
+    }
     .action {
-      flex: 1; padding: 9px 10px; cursor: pointer;
+      padding: 9px 10px; cursor: pointer; text-align: center; text-decoration: none;
       color: var(--navy); background: transparent;
       border: 1px solid rgba(21, 58, 91, .3); border-radius: 2px;
     }
@@ -229,12 +232,13 @@
       nav { display: flex; overflow-x: auto; margin-top: 12px; padding-bottom: 6px; }
       nav a { flex: 0 0 auto; grid-template-columns: 26px auto; padding: 7px 9px; }
       .sidebar-actions {
-        position: fixed; z-index: 10; right: 14px; bottom: 14px;
-        width: 118px; margin: 0; flex-direction: column;
+        display: grid; position: static;
+        width: 100%; margin-top: 10px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
       .action {
-        flex: none; width: 100%; white-space: nowrap;
-        background: var(--white); box-shadow: 0 5px 20px rgba(0,0,0,.12);
+        width: 100%; min-width: 0; white-space: normal;
+        background: rgba(255, 253, 248, .62); box-shadow: none;
       }
       main { padding-top: 24px; }
     }
@@ -356,34 +360,34 @@
           
           <div class="questions"><article class="question" data-search="1. 传感器">
               <h3>1. 传感器</h3>
-              <div class="answer"><p>传感器是能够感受规定的被测量，并按一定规律将其转换成电信号的器件或装置。</p><aside class="memory"><span>速记</span><p><strong>敏感感受、转换变电、电路处理</strong></p></aside><ul><li>敏感元件：直接感受被测量并产生响应。</li><li>转换元件：把响应转换为适合传输、处理的电信号。</li><li>转换电路：将电信号转换成便于测量和使用的电量。</li></ul></div>
+              <div class="answer"><p><strong>先理解：传感器就像机器的“眼、耳、鼻”。</strong> 它先感受温度、压力、光线等物理量，再把这些信息变成计算机能处理的电信号。 考试可答：传感器是能够感受规定的被测量，并按一定规律将其转换成电信号的器件或装置，通常由三部分组成：</p><aside class="memory"><span>速记</span><p><strong>敏感感受、转换变电、电路处理</strong></p></aside><ul><li>敏感元件：直接感受被测量，如感受温度变化。</li><li>转换元件：把感受到的变化转换成电信号。</li><li>转换电路：放大、整理信号，使其便于测量和处理。</li></ul><p><strong>例子：</strong>空调温度传感器感受到室温后，将温度变成电信号，空调据此决定是否制冷。</p></div>
             </article><article class="question" data-search="5. 热电效应">
               <h3>5. 热电效应</h3>
-              <div class="answer"><p>两种导体组成闭合回路，当两个接点温度不同时，产生热电势和电流。 热电偶由热电极、绝缘套保护管、接线盒组成，通常配合显示仪表、记录仪表使用，适合电炉、冶炼炉、陶瓷烧制等高温测量。</p></div>
+              <div class="answer"><p><strong>先理解：温度差可以“发电”。</strong> 两种不同导体组成闭合回路，当两个接点的温度不同时，回路中会产生热电势和电流，这种现象叫热电效应。 热电偶利用热电势的大小判断温度，主要由热电极、保护管和接线盒组成。 <strong>例子：</strong>普通温度计无法放入上千摄氏度的炼钢炉中，可以把热电偶伸入炉内，通过产生的电压测量炉温。</p><aside class="memory"><span>速记</span><p><strong>记忆：两种金属、两个温度、产生电压。</strong></p></aside></div>
             </article><article class="question" data-search="6. 光电效应">
               <h3>6. 光电效应</h3>
-              <div class="answer"><p>物质吸收光子后产生电流，即“光生电”。 常见类型：</p><aside class="memory"><span>速记</span><p><strong>透、反、辐、遮、开</strong></p></aside><p>即透射式、反射式、辐射式、遮挡式和开关式。</p></div>
+              <div class="answer"><p><strong>先理解：有光照射，电信号就发生变化。</strong> 物质吸收光子后，内部电子受到激发而形成电流，这种“光生电”的现象叫光电效应。光电传感器利用光线的有无、强弱或变化来检测物体。 常见类型：</p><aside class="memory"><span>速记</span><p><strong>透、反、辐、遮、开</strong></p></aside><p>即透射式、反射式、辐射式、遮挡式和开关式。 <strong>例子：</strong>自动门检测到人遮挡光线后开门；手机根据环境光自动调整屏幕亮度；流水线用光电传感器统计产品数量。</p></div>
             </article><article class="question" data-search="7. 霍尔效应">
               <h3>7. 霍尔效应</h3>
-              <div class="answer"><p>通电半导体放入磁场，在垂直于电流和磁场的方向产生电动势。 电动势方向同时垂直于电流方向和磁场方向。常用于霍尔电流、位移和位置传感器。</p></div>
+              <div class="answer"><p><strong>先理解：用磁场的变化来产生可测量的电压。</strong> 把通电的半导体薄片放入磁场中，会在同时垂直于电流和磁场的方向产生电动势，这种现象叫霍尔效应。它可用于检测电流、位置、位移和转速。 <strong>例子：</strong>手机翻盖保护套合上时，磁铁触发霍尔传感器，使屏幕自动熄灭；电动车利用霍尔传感器检测车轮和电机转动。</p><aside class="memory"><span>速记</span><p><strong>记忆：通电半导体遇磁场，侧面产生电压。</strong></p></aside></div>
             </article><article class="question" data-search="8. 超声波传感器">
               <h3>8. 超声波传感器</h3>
-              <div class="answer"><p>超声波探头由压电晶片组成，既能发射也能接收超声波。测量时发射脉冲，脉冲遇到物体或分界面后反射，再由探头接收，根据往返时间计算距离或厚度：</p><aside class="memory"><span>速记</span><p><strong>δ = ct / 2</strong></p></aside><p>超声波穿透液体、固体的能力强，遇分界面产生明显反射，遇运动物体会产生多普勒效应。应用包括探伤、测距、定位和多普勒雷达。</p></div>
+              <div class="answer"><p><strong>先理解：像蝙蝠一样，发出声音再听回声。</strong> 超声波探头主要由压电晶片组成，既能发射也能接收超声波。探头发出超声波，遇到物体后产生回波，根据从发射到接收的往返时间计算距离或厚度：</p><aside class="memory"><span>速记</span><p><strong>δ = ct / 2</strong></p></aside><p>其中 <code>c</code> 是声速，<code>t</code> 是往返时间，除以 2 是因为声音走了一个来回。 超声波穿透液体、固体的能力较强，遇到分界面会反射，遇到运动物体还会产生多普勒效应。 <strong>例子：</strong>汽车倒车雷达测量车尾与障碍物的距离；B 超利用回波观察人体内部；工业上利用回波检测金属内部裂纹。</p><aside class="memory"><span>速记</span><p><strong>流程：发射 → 反射 → 接收 → 计时 → 除以 2。</strong></p></aside></div>
             </article><article class="question" data-search="9. MEMS">
               <h3>9. MEMS</h3>
-              <div class="answer"><p>MEMS 以微电子、微机械和材料科学为基础，由微型传感器、微型执行器及相应处理电路构成。 特点：</p><aside class="memory"><span>速记</span><p><strong>小、轻、低、少、高、批、集、智</strong></p></aside><p>体积小、重量轻、成本低、功耗少、可靠性高、可批量、易集成、智能化。</p></div>
+              <div class="answer"><p><strong>先理解：MEMS 就是把很小的机械结构和电子电路做到一块芯片上。</strong> MEMS 是以微电子、微机械和材料科学为基础，由微型传感器、微型执行器和处理电路组成的微型系统。 特点：</p><aside class="memory"><span>速记</span><p><strong>小、轻、低、少、高、批、集、智</strong></p></aside><p>体积小、重量轻、成本低、功耗低、可靠性高，适合批量生产，并且容易集成和智能化。 <strong>例子：</strong>手机中的加速度计和陀螺仪可以判断横竖屏、计步和手机姿态；汽车安全气囊利用 MEMS 加速度传感器判断是否发生碰撞。</p></div>
             </article><article class="question" data-search="10. 智能传感器">
               <h3>10. 智能传感器</h3>
-              <div class="answer"><p>智能传感器是将敏感元件、信号调理电路、微处理器和接口高度集成的器件，具有感知、转换、处理、判断、存储和双向通信能力，还能完成自检、自校、自补偿、自诊断。 流程：</p><aside class="memory"><span>速记</span><p><strong>感知 → 转换 → 处理 → 输出</strong></p></aside><p>外界物理量先转换为模拟电信号，再经过调理和模数转换，由微处理器计算，最后以模拟量、数字量或显示结果输出。</p></div>
+              <div class="answer"><p><strong>先理解：普通传感器只有“感官”，智能传感器还有“大脑”。</strong> 智能传感器把敏感元件、信号处理电路、微处理器和通信接口集成在一起，不仅能采集信号，还能计算、判断、存储和通信，并具有自检、自校准、自补偿、自诊断能力。 流程：</p><aside class="memory"><span>速记</span><p><strong>感知 → 转换 → 处理 → 输出</strong></p></aside><p>外界物理量先转换成模拟电信号，再经过调理和模数转换，交给微处理器分析，最后输出或发送结果。 <strong>例子：</strong>智能温度传感器不仅测温，还能自动修正误差；温度过高时可以直接发出报警信息。</p></div>
             </article><article class="question" data-search="11. WSN 特点">
               <h3>11. WSN 特点</h3>
-              <div class="answer"><aside class="memory"><span>速记</span><p><strong>大、自、动、可、数、集、协</strong></p></aside><p>大规模、自组织、动态性、可靠性、以数据为中心、集成化、协作执行任务。其中“以数据为中心”表示用户更关心监测数据，而不是某个具体节点。</p></div>
+              <div class="answer"><p><strong>先理解：WSN 是大量无线传感器组成的“协作监测网”。</strong> 无线传感器网络中的节点能够自动组网、相互传递数据，并共同完成监测任务。 主要特点：</p><aside class="memory"><span>速记</span><p><strong>规模大、自组网、会变化、较可靠、重数据、能协作</strong></p></aside><ul><li>大规模：可以部署大量传感器节点。</li><li>自组织：没有固定网络也能自动建立连接。</li><li>动态性：节点可能移动、休眠、损坏或加入网络。</li><li>可靠性：单个节点失效时，其他节点仍可继续传输。</li><li>以数据为中心：用户关心“温度是多少”，而不是“哪个节点测到”。</li><li>集成协作：节点共同采集、处理和转发数据。</li></ul><p><strong>例子：</strong>在森林中布置大量温湿度和烟雾节点，节点自动组网，一旦多处数据异常，就向管理中心发出火灾预警。</p></div>
             </article><article class="question" data-search="15. WSN 网络结构">
               <h3>15. WSN 网络结构</h3>
-              <div class="answer"><ul><li>网状：节点平等、相互协作。</li><li>簇树：分层，簇头汇聚数据。</li><li>星型：中心节点统一汇聚。</li></ul><p>网状模式可靠性强；簇树模式便于分层管理；星型模式结构简单，但中心节点故障会影响全网。</p></div>
+              <div class="answer"><p>可以把数据传输理解成“班级传话”：</p><ul><li>网状模式：同学之间可以互相转告，节点地位相同、可多跳传输；路线多，可靠性强。</li><li>簇树模式：先由小组成员报告给组长，再由组长向上传递；层次清晰、便于管理。</li><li>星型模式：所有同学直接报告给老师；结构简单，但中心节点故障会影响整个网络。</li></ul><aside class="memory"><span>速记</span><p><strong>网状互传、簇树分层、星型中心。</strong></p></aside></div>
             </article><article class="question" data-search="18. ZigBee 与 6LoWPAN">
               <h3>18. ZigBee 与 6LoWPAN</h3>
-              <div class="answer"><p>相同点：都可自组网，都基于 IEEE 802.15.4，以低功耗为目标，可支持大量节点和 AES-128 加密。 不同点：</p><ul><li>ZigBee：私有协议、完整协议栈、节点无 IP、通常使用串口网关。</li><li>6LoWPAN：公有免费、支持 TCP/IP、每个节点有 IP，主要定义 IP 适配层。</li></ul><p>6LoWPAN 的适配层还负责对较大的 IPv6 数据报进行首部压缩、分片和重组，使其能够在 IEEE 802.15.4 网络上传输。</p></div>
+              <div class="answer"><p><strong>先理解：ZigBee 像物联网内部使用的一套专用语言；6LoWPAN 的重点是让低功耗设备也能使用 IPv6 接入互联网。</strong> 相同点：都能自组网，都基于 IEEE 802.15.4，具有低功耗、多节点和较高安全性的特点，并支持 AES-128 加密。 不同点：</p><ul><li>ZigBee：定义了较完整的协议栈，网络内部节点通常没有 IP 地址，需要通过网关接入互联网。</li><li>6LoWPAN：采用 TCP/IP 架构，节点可以拥有 IPv6 地址，更容易直接接入互联网。</li><li>ZigBee 属于专用协议体系；6LoWPAN 是公开的 IP 适配方案。</li></ul><p>由于 IPv6 数据报比 IEEE 802.15.4 的帧大，6LoWPAN 适配层还负责首部压缩、分片和重组。</p><aside class="memory"><span>速记</span><p><strong>ZigBee：完整专用、通过网关；6LoWPAN：自带 IP、方便上网。</strong></p></aside></div>
             </article></div>
         </section><section class="chapter" id="chapter-4">
           <header class="chapter-head">
@@ -518,6 +522,11 @@
     document.querySelector('#topButton').addEventListener('click', () => {
       scrollTo({ top: 0, behavior: 'smooth' });
     });
+    if (location.hash) {
+      requestAnimationFrame(() => {
+        document.querySelector(location.hash)?.scrollIntoView({ behavior: 'auto' });
+      });
+    }
     addEventListener('scroll', updateProgress, { passive: true });
     updateProgress();
   </script>
