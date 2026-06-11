@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="8-10 四种技术怎样协作">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">8-10 四种技术怎样协作</text>
+      <text x="87" y="78" class="sub">一间会自动调节环境的智慧教室</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M600 675Q600 662 333.5 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 866.5 383.5" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 333.5 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/><path d="M600 675Q600 662 866.5 660.0" fill="none" stroke="#68747b" stroke-width="1.5" stroke-dasharray="6 6" opacity=".45"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="491.0" height="38" rx="9" fill="#f2cda8"/>
+
+              <text x="333.5" y="159.0" text-anchor="middle" class="key">泛在网：连</text>
+              <path d="M284.3 240.42499999999998Q333.5 183.02499999999998 382.7 240.42499999999998M302.3 256.025Q333.5 218.325 364.7 256.025M318.7 270.72499999999997Q333.5 252.725 348.3 270.72499999999997" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="333.5" cy="282.22499999999997" r="5.7" fill="#bd4632"/>
+              <text x="333.5" y="335.5" text-anchor="middle" class="body">让教室设备随时随地互联</text>
+            </g><g filter="url(#shadow)">
+              <rect x="609.0" y="120.0" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="621.0" y="132.0" width="491.0" height="38" rx="9" fill="#dce9ef"/>
+
+              <text x="866.5" y="159.0" text-anchor="middle" class="key">普适计算：服务人</text>
+              <circle cx="841.9" cy="215.825" r="16.4" fill="#f2cda8" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="891.1" cy="215.825" r="16.4" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M813.2 277.325Q841.9 235.52499999999998 870.6 277.325M862.4 277.325Q891.1 235.52499999999998 919.8 277.325" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="866.5" y="335.5" text-anchor="middle" class="body">环境主动调节灯光和空调</text>
+            </g><g filter="url(#shadow)">
+              <rect x="76.0" y="396.5" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="408.5" width="491.0" height="38" rx="9" fill="#e8ddd0"/>
+
+              <text x="333.5" y="435.5" text-anchor="middle" class="key">物联网：感</text>
+              <path d="M322.0 468.52500000000003V529.225A23.0 23.0 0 1 0 345.0 529.225V468.52500000000003A11.5 11.5 0 0 0 322.0 468.52500000000003Z" fill="#fff" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M333.5 491.52500000000003V544.0250000000001" stroke="#bd4632" stroke-width="9.8" stroke-linecap="round"/>
+              <text x="333.5" y="612.0" text-anchor="middle" class="body">感知人数、温度和光照</text>
+            </g><g filter="url(#shadow)">
+              <rect x="609.0" y="396.5" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="621.0" y="408.5" width="491.0" height="38" rx="9" fill="#dce9df"/>
+
+              <text x="866.5" y="435.5" text-anchor="middle" class="key">云计算：算</text>
+              <path d="M815.7 543.125C794.3 507.92500000000007 827.1 487.42500000000007 849.3 498.92500000000007C863.2 460.32500000000005 916.5 465.225 920.6 504.62500000000006C949.3 509.52500000000003 939.5 544.825 914.1 544.825Z" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="866.5" y="612.0" text-anchor="middle" class="body">集中存储并分析海量数据</text>
+            </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">两组协作：泛在网连接环境供普适计算服务人；物联网感知物体供云计算处理数据</text>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">泛在网连、物联网感、云计算算、普适计算服务人</text>
+    </svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="9-4 物联网安全六道防线">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">9-4 物联网安全六道防线</text>
+      <text x="87" y="78" class="sub">一次智能门锁开门请求怎样被层层保护</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M415.3 249.2H427.3" class="arrow"/><path d="M770.7 249.2H782.7" class="arrow"/><path d="M955.3 381.5H1144V387.5H244.7V392.5" class="arrow"/><path d="M415.3 525.8H427.3" class="arrow"/><path d="M770.7 525.8H782.7" class="arrow"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <circle cx="104.0" cy="151.0" r="15" fill="#bd4632"/><text x="104.0" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">1</text>
+              <text x="244.66666666666666" y="159.0" text-anchor="middle" class="key">身份认证</text>
+              <path d="M199.56666666666666 266.625C176.56666666666666 191.225 308.66666666666663 173.225 293.06666666666666 252.725
+        M212.66666666666666 277.325C194.66666666666666 217.42499999999998 288.96666666666664 194.52499999999998 279.96666666666664 261.72499999999997
+        M228.26666666666665 282.22499999999997C216.76666666666665 233.02499999999998 272.56666666666666 219.92499999999998 266.76666666666665 273.22499999999997
+        M244.66666666666666 283.025C238.06666666666666 246.125 256.16666666666663 239.625 253.66666666666666 275.72499999999997" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="244.66666666666666" y="335.5" text-anchor="middle" class="body">先确认用户和设备是谁</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="120.0" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="132.0" width="313.3" height="38" rx="9" fill="#dce9ef"/>
+              <circle cx="459.3" cy="151.0" r="15" fill="#bd4632"/><text x="459.3" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">2</text>
+              <text x="600.0" y="159.0" text-anchor="middle" class="key">访问控制</text>
+              <rect x="554.9" y="232.225" width="90.2" height="64.0" rx="9.8" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M572.1 232.225V207.625A27.9 27.9 0 0 1 627.9 207.625V232.225" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="600.0" cy="258.425" r="8.2" fill="#bd4632"/><path d="M600.0 265.025V279.825" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="600.0" y="335.5" text-anchor="middle" class="body">再判断是否拥有开门权限</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="120.0" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="132.0" width="313.3" height="38" rx="9" fill="#e8ddd0"/>
+              <circle cx="814.7" cy="151.0" r="15" fill="#bd4632"/><text x="814.7" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">3</text>
+              <text x="955.3333333333333" y="159.0" text-anchor="middle" class="key">加密与完整性</text>
+              <path d="M955.3333333333333 179.725L1004.5333333333333 201.02499999999998V233.02499999999998C1004.5333333333333 268.325 977.4333333333333 288.825 955.3333333333333 300.325C933.2333333333332 288.825 906.1333333333332 268.325 906.1333333333332 233.02499999999998V201.02499999999998Z" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M932.3333333333333 237.92499999999998L949.6333333333332 256.025L982.4333333333333 219.125" fill="none" stroke="#bd4632" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="335.5" text-anchor="middle" class="body">保护指令不被窃听或篡改</text>
+            </g><g filter="url(#shadow)">
+              <rect x="76.0" y="396.5" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="408.5" width="313.3" height="38" rx="9" fill="#dce9df"/>
+              <circle cx="104.0" cy="427.5" r="15" fill="#bd4632"/><text x="104.0" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">4</text>
+              <text x="244.66666666666666" y="435.5" text-anchor="middle" class="key">证书与 PKI</text>
+              <path d="M199.56666666666666 457.92500000000007H289.76666666666665V552.225H199.56666666666666Z" fill="#fff" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M217.56666666666666 484.92500000000007H270.8666666666667M217.56666666666666 507.12500000000006H261.06666666666666" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="264.3666666666667" cy="533.325" r="18.0" fill="#d9aa48" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M254.46666666666667 548.9250000000001L247.96666666666667 571.825L265.16666666666663 562.0250000000001L281.56666666666666 571.825L274.96666666666664 548.9250000000001" fill="#f2cda8" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="244.66666666666666" y="612.0" text-anchor="middle" class="body">用数字证书验证通信双方</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="396.5" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="408.5" width="313.3" height="38" rx="9" fill="#f1dfb9"/>
+              <circle cx="459.3" cy="427.5" r="15" fill="#bd4632"/><text x="459.3" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">5</text>
+              <text x="600.0" y="435.5" text-anchor="middle" class="key">数字签名</text>
+              <path d="M545.9 548.125H654.9" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M554.9 533.325C577.9 466.92500000000007 595.9 480.82500000000005 584.4 527.625C595.9 506.225 610.7 500.52500000000003 615.6 524.325C625.4 507.92500000000007 636.9 514.4250000000001 645.9 526.725" fill="none" stroke="#bd4632" stroke-width="4.1" stroke-linecap="round"/>
+              <text x="600.0" y="612.0" text-anchor="middle" class="body">证明发送者并防止抵赖</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="396.5" width="337.3" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="408.5" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <circle cx="814.7" cy="427.5" r="15" fill="#bd4632"/><text x="814.7" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">6</text>
+              <text x="955.3333333333333" y="435.5" text-anchor="middle" class="key">安全审计</text>
+              <path d="M911.0333333333333 457.92500000000007H999.6333333333332V567.725H911.0333333333333Z" fill="#fff" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M930.7333333333332 484.12500000000006L940.5333333333333 493.92500000000007L956.9333333333333 475.12500000000006M967.6333333333332 484.92500000000007H984.8333333333333
+        M930.7333333333332 512.825L940.5333333333333 522.625L956.9333333333333 503.82500000000005M967.6333333333332 513.625H984.8333333333333
+        M930.7333333333332 541.5250000000001L940.5333333333333 551.325L956.9333333333333 532.5250000000001M967.6333333333332 542.325H984.8333333333333" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="612.0" text-anchor="middle" class="body">保存日志，发现异常可追踪</text>
+            </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">智能门锁防线：认证是谁 → 控制能做什么 → 加密保护数据 → 证书验身份 → 签名防抵赖 → 审计可追踪</text>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">认、控、密、证、签、审</text>
+    </svg>

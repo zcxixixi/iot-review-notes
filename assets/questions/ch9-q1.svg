@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="9-1 物联网安全为何特殊">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">9-1 物联网安全为何特殊</text>
+      <text x="87" y="78" class="sub">智能门锁从设备到网络都可能遭到攻击</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M415.3 387.5H427.3" class="arrow"/><path d="M770.7 387.5H782.7" class="arrow"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="313.3" height="38" rx="9" fill="#f2cda8"/>
+              <circle cx="104.0" cy="151.0" r="15" fill="#bd4632"/><text x="104.0" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">1</text>
+              <text x="244.66666666666666" y="159.0" text-anchor="middle" class="key">终端节点特殊</text>
+              <rect x="196.66666666666666" y="328.8" width="96" height="96" rx="10" fill="#d9aa48" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="219.66666666666666" y="351.8" width="50" height="50" rx="6" fill="#fff" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M182.66666666666666 346.8L196.66666666666666 346.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M182.66666666666666 376.8L196.66666666666666 376.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M182.66666666666666 406.8L196.66666666666666 406.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M292.66666666666663 346.8L306.66666666666663 346.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M292.66666666666663 376.8L306.66666666666663 376.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M292.66666666666663 406.8L306.66666666666663 406.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M214.66666666666666 314.8L214.66666666666666 328.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M244.66666666666666 314.8L244.66666666666666 328.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M274.66666666666663 314.8L274.66666666666663 328.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M214.66666666666666 424.8L214.66666666666666 438.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M244.66666666666666 424.8L244.66666666666666 438.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M274.66666666666663 424.8L274.66666666666663 438.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="244.66666666666666" y="592.0" text-anchor="middle" class="body">数量多、能力弱、无人值守，容易</text><text x="244.66666666666666" y="612.0" text-anchor="middle" class="body">被控制</text>
+            </g><g filter="url(#shadow)">
+              <rect x="431.3" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="443.3" y="132.0" width="313.3" height="38" rx="9" fill="#dce9ef"/>
+              <circle cx="459.3" cy="151.0" r="15" fill="#bd4632"/><text x="459.3" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">2</text>
+              <text x="600.0" y="159.0" text-anchor="middle" class="key">接入安全特殊</text>
+              <rect x="545.0" y="371.8" width="110" height="78" rx="12" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M566.0 371.8V341.8A34 34 0 0 1 634.0 341.8V371.8" fill="none" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="600.0" cy="403.8" r="10" fill="#bd4632"/><path d="M600.0 411.8V429.8" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="600.0" y="612.0" text-anchor="middle" class="body">防止假设备和非法用户进入网络</text>
+            </g><g filter="url(#shadow)">
+              <rect x="786.7" y="120.0" width="337.3" height="535.0" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="798.7" y="132.0" width="313.3" height="38" rx="9" fill="#e8ddd0"/>
+              <circle cx="814.7" cy="151.0" r="15" fill="#bd4632"/><text x="814.7" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">3</text>
+              <text x="955.3333333333333" y="159.0" text-anchor="middle" class="key">传输安全特殊</text>
+              <path d="M955.3333333333333 307.8L1015.3333333333333 333.8V372.8C1015.3333333333333 415.8 982.3333333333333 440.8 955.3333333333333 454.8C928.3333333333333 440.8 895.3333333333333 415.8 895.3333333333333 372.8V333.8Z" fill="#dce9ef" stroke="#173f61" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M927.3333333333333 378.8L948.3333333333333 400.8L988.3333333333333 355.8" fill="none" stroke="#bd4632" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="955.3333333333333" y="612.0" text-anchor="middle" class="body">无线敏感数据要防窃听和篡改</text>
+            </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">攻击可能沿链路进入：先威胁受限终端 → 冒充身份接入 → 窃听或篡改传输数据</text>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">端、接、传：终端防控制，接入验身份，传输防泄露</text>
+    </svg>

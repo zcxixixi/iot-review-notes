@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="8-7 云计算四类服务">
+      <defs>
+        <pattern id="lines" width="1200" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#dfd3c5" stroke-width="1"/></pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd4632"/></marker>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#173f61" flood-opacity=".09"/></filter>
+        <style>
+          text { font-family:"KaiTi","STKaiti","Songti SC",serif;fill:#24313d; }
+          .title { font-size:31px;font-weight:700;fill:#173f61; }
+          .sub { font-size:16px;fill:#68747b; }
+          .key { font-size:18px;font-weight:700;fill:#bd4632; }
+          .body { font-size:16px;fill:#24313d; }
+          .arrow { fill:none;stroke:#bd4632;stroke-width:3;stroke-linecap:round;marker-end:url(#arrow); }
+        </style>
+      </defs>
+      <rect width="1200" height="760" rx="24" fill="#fbf7ee"/><rect width="1200" height="760" rx="24" fill="url(#lines)" opacity=".82"/>
+      <line x1="57" y1="0" x2="57" y2="760" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
+      <text x="85" y="49" class="title">8-7 云计算四类服务</text>
+      <text x="87" y="78" class="sub">把云服务想成一栋逐层完善的出租楼</text>
+      <path d="M84 97C360 93 780 101 1116 96" fill="none" stroke="#173f61" stroke-width="1.5" opacity=".3"/>
+      <path d="M593.0 249.2H605.0" class="arrow"/><path d="M866.5 381.5H1144V387.5H333.5V392.5" class="arrow"/><path d="M593.0 525.8H605.0" class="arrow"/>
+      <g filter="url(#shadow)">
+              <rect x="76.0" y="120.0" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="132.0" width="491.0" height="38" rx="9" fill="#f2cda8"/>
+              <circle cx="104.0" cy="151.0" r="15" fill="#bd4632"/><text x="104.0" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">1</text>
+              <text x="333.5" y="159.0" text-anchor="middle" class="key">HaaS 硬件</text>
+              <rect x="285.9" y="182.225" width="95.1" height="108.2" rx="6.6" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M299.1 204.325H367.9M299.1 233.825H367.9M299.1 263.425H367.9" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#bd4632"><circle cx="358.1" cy="196.125" r="4.1"/><circle cx="358.1" cy="225.625" r="4.1"/><circle cx="358.1" cy="255.225" r="4.1"/></g>
+              <text x="333.5" y="335.5" text-anchor="middle" class="body">提供实体服务器和存储设备</text>
+            </g><g filter="url(#shadow)">
+              <rect x="609.0" y="120.0" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="621.0" y="132.0" width="491.0" height="38" rx="9" fill="#dce9ef"/>
+              <circle cx="637.0" cy="151.0" r="15" fill="#bd4632"/><text x="637.0" y="157.0" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">2</text>
+              <text x="866.5" y="159.0" text-anchor="middle" class="key">IaaS 基础设施</text>
+              <path d="M815.7 266.625C794.3 231.42499999999998 827.1 210.92499999999998 849.3 222.42499999999998C863.2 183.825 916.5 188.725 920.6 228.125C949.3 233.02499999999998 939.5 268.325 914.1 268.325Z" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="866.5" y="335.5" text-anchor="middle" class="body">提供虚拟机、网络和存储</text>
+            </g><g filter="url(#shadow)">
+              <rect x="76.0" y="396.5" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="88.0" y="408.5" width="491.0" height="38" rx="9" fill="#e8ddd0"/>
+              <circle cx="104.0" cy="427.5" r="15" fill="#bd4632"/><text x="104.0" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">3</text>
+              <text x="333.5" y="435.5" text-anchor="middle" class="key">PaaS 平台</text>
+              <path d="M304.8 471.82500000000005L276.1 512.825L304.8 553.825M362.2 471.82500000000005L390.9 512.825L362.2 553.825M348.3 462.02500000000003L318.7 563.625" fill="none" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="333.5" y="612.0" text-anchor="middle" class="body">提供开发、测试和运行环境</text>
+            </g><g filter="url(#shadow)">
+              <rect x="609.0" y="396.5" width="515.0" height="258.5" rx="16" fill="#fffdf8" stroke="#173f61" stroke-width="2"/>
+              <rect x="621.0" y="408.5" width="491.0" height="38" rx="9" fill="#dce9df"/>
+              <circle cx="637.0" cy="427.5" r="15" fill="#bd4632"/><text x="637.0" y="433.5" text-anchor="middle" style="font:700 16px Georgia;fill:#fff">4</text>
+              <text x="866.5" y="435.5" text-anchor="middle" class="key">SaaS 软件</text>
+              <rect x="831.2" y="462.02500000000003" width="70.5" height="101.7" rx="11.5" fill="#dce9ef" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="846.0" y="481.62500000000006" width="41.0" height="34.4" rx="5.7" fill="#739477"/>
+        <path d="M846.8 536.625H886.2" stroke="#173f61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="866.5" cy="552.225" r="4.1" fill="#bd4632"/>
+              <text x="866.5" y="612.0" text-anchor="middle" class="body">在线邮箱和办公软件直接使用</text>
+            </g>
+      <text x="600" y="680" text-anchor="middle" class="sub">云服务逐层上升：硬件资源 → 基础设施 → 开发平台 → 可直接使用的软件</text>
+      <rect x="82" y="695" width="1036" height="45" rx="11" fill="#173f61"/>
+      <text x="600" y="725" text-anchor="middle" style="font:700 20px 'KaiTi','STKaiti',serif;fill:#fffdf8">硬、基、平、软：越往上，用户管理得越少</text>
+    </svg>

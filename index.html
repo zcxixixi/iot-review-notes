@@ -330,7 +330,7 @@
         <span hidden>搜索题目</span>
         <input class="search" type="search" placeholder="搜索：RFID、定位、5G…" autocomplete="off">
       </label>
-      <nav aria-label="章节目录"><a href="#chapter-1"><b>01</b><span>物联网绪论</span></a><a href="#chapter-2"><b>02</b><span>自动识别技术</span></a><a href="#chapter-3"><b>03</b><span>传感器与无线传感网</span></a><a href="#chapter-4"><b>04</b><span>定位技术</span></a><a href="#chapter-5"><b>05</b><span>智能嵌入技术</span></a><a href="#chapter-6"><b>06</b><span>通信组网技术</span></a><a href="#chapter-7"><b>07</b><span>物联网网络服务</span></a><a href="#chapter-8"><b>08</b><span>海量数据存储与处理</span></a></nav>
+      <nav aria-label="章节目录"><a href="#chapter-1"><b>01</b><span>物联网绪论</span></a><a href="#chapter-2"><b>02</b><span>自动识别技术</span></a><a href="#chapter-3"><b>03</b><span>传感器与无线传感网</span></a><a href="#chapter-4"><b>04</b><span>定位技术</span></a><a href="#chapter-5"><b>05</b><span>智能嵌入技术</span></a><a href="#chapter-6"><b>06</b><span>通信组网技术</span></a><a href="#chapter-8"><b>08</b><span>海量数据存储与处理</span></a><a href="#chapter-9"><b>09</b><span>物联网安全技术</span></a></nav>
       <div class="sidebar-actions">
         <a class="action" href="downloads/iot-review-notes.pdf" download>下载 PDF</a>
         <a class="action" href="downloads/iot-review-notes.md" download>下载 MD</a>
@@ -827,54 +827,6 @@
               </figure>
               <div class="answer"><p><strong>先理解：5G 不只是“手机网速更快”，还要连接海量设备，并支持要求极高的实时控制。</strong></p><aside class="memory"><span>速记</span><p><strong>增强宽带、海量物联、低延高靠</strong></p></aside><ul><li>eMBB（增强移动宽带）：解决“网速要快”，适合 4K/8K 视频、VR/AR 和高速下载。</li><li>mMTC（海量机器通信）：解决“设备要多”，适合智慧城市中的水表、电表、路灯和大量传感器。</li><li>URLLC（超高可靠、超低时延通信）：解决“反应要快且不能出错”，适合自动驾驶、远程控制和工业自动化。</li></ul><p><strong>例子：</strong>看超高清视频用 eMBB；一座城市连接百万个传感器用 mMTC；机械臂需要毫秒级响应时用 URLLC。</p><aside class="memory"><span>速记</span><p><strong>一句话：eMBB 管快，mMTC 管多，URLLC 管稳和及时。</strong></p></aside></div>
             </article></div>
-        </section><section class="chapter" id="chapter-7">
-          <header class="chapter-head">
-            <span class="chapter-no">07</span>
-            <div><small>CHAPTER</small><h2>第7章 物联网网络服务</h2></div>
-          </header>
-          <figure class="memory-map">
-            <img src="assets/chapter-7.svg" alt="第7章视觉记忆场景图"
-                 width="1200" height="620" style="aspect-ratio:1200/620" loading="eager">
-            <figcaption><b>看图记忆：</b>追踪一箱牛奶：读 EPC 标签，NS 找地址，EPCIS 查档案，PML 展示内容。</figcaption>
-          </figure>
-
-          <div class="questions"><article class="question has-visual" data-search="1. IOT-NS 与 IOT-IS">
-              <h3>1. IOT-NS 与 IOT-IS</h3>
-
-              <figure class="concept-map">
-                <a href="assets/questions/ch7-q1.svg" target="_blank" rel="noopener" title="点击查看完整大图">
-                  <img src="assets/questions/ch7-q1.svg" alt="1. IOT-NS 与 IOT-IS关键词场景记忆图"
-                       width="1200" height="760"
-                       style="aspect-ratio:1200/760" loading="eager">
-                </a>
-                <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
-              </figure>
-              <div class="answer"><p><strong>先理解：物品标签只有一个编号，但详细信息存放在网络服务器中，所以必须先“找到服务器”，再“查询信息”。</strong></p><ul><li>IOT-NS（物联网名称解析服务）：把 RFID 标签 ID 转换成 URI 或服务器地址，作用类似互联网的 DNS。</li><li>IOT-IS（物联网信息发布服务）：负责存储、发布和共享物品的详细信息。</li><li>查询时，系统先通过 IOT-NS 找到对应的 IOT-IS，再读取物品信息。</li></ul><p><strong>例子：</strong>扫描商品的 EPC 标签后，IOT-NS 根据编号找到生产商的信息服务器，IOT-IS 再返回商品名称、产地、生产日期和物流状态。</p><aside class="memory"><span>速记</span><p><strong>NS 负责找，IS 负责存。</strong></p></aside><aside class="memory"><span>速记</span><p><strong>类比：NS 像电话簿，IS 像保存档案的办公室。</strong></p></aside></div>
-            </article><article class="question has-visual" data-search="7. IOT-IS 与 EPCIS">
-              <h3>7. IOT-IS 与 EPCIS</h3>
-
-              <figure class="concept-map">
-                <a href="assets/questions/ch7-q7.svg" target="_blank" rel="noopener" title="点击查看完整大图">
-                  <img src="assets/questions/ch7-q7.svg" alt="7. IOT-IS 与 EPCIS关键词场景记忆图"
-                       width="1200" height="760"
-                       style="aspect-ratio:1200/760" loading="eager">
-                </a>
-                <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
-              </figure>
-              <div class="answer"><p><strong>先理解：EPCIS 是 IOT-IS 的一种典型实现，相当于专门管理 EPC 物品信息的档案系统。</strong> EPCIS 利用网络数据库存储和查询物品信息，并提供统一接口，使生产商、运输商、仓库和销售商能够共享物品在供应链中的状态。 主要功能：</p><ul><li>标签信息传输：接收识读器或客户端上传的 EPC 和传感信息。</li><li>数据存储：保存物品类型、时间、地点、状态和流转记录。</li><li>数据查询：根据用户权限返回相应的物品信息。</li></ul><p>工作流程：</p><aside class="memory"><span>速记</span><p><strong>客户端上传 → SOAP 封装 → 服务器处理 → 数据库/PML 存储 → HTML 查询显示</strong></p></aside><p><strong>例子：</strong>一箱牛奶从工厂到物流中心再到超市，每次被 RFID 识读器扫描，时间、地点和状态都会上传 EPCIS。消费者查询时，就能看到它的流通过程。</p><aside class="memory"><span>速记</span><p><strong>记忆：EPCIS 负责收数据、存档案、供查询。</strong></p></aside></div>
-            </article><article class="question has-visual" data-search="10. PML">
-              <h3>10. PML</h3>
-
-              <figure class="concept-map">
-                <a href="assets/questions/ch7-q10.svg" target="_blank" rel="noopener" title="点击查看完整大图">
-                  <img src="assets/questions/ch7-q10.svg" alt="10. PML关键词场景记忆图"
-                       width="1200" height="760"
-                       style="aspect-ratio:1200/760" loading="eager">
-                </a>
-                <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
-              </figure>
-              <div class="answer"><p><strong>先理解：EPC 像物品的“身份证号码”，PML 像物品的“电子档案”。</strong> PML（物理标记语言）是描述自然物体的信息标准，也是物联网中存储和交换物品信息的标准格式。</p><ul><li>以 XML 为基础。</li><li>可以描述物品名称、生产商、时间、地点、温度和物流状态等信息。</li><li>将信息按照统一结构组织，便于不同企业和系统理解、存储和交换。</li></ul><p><strong>例子：</strong>EPC 只能说明“这是编号为 123 的药品”，PML 可以继续描述药品名称、生产日期、有效期、运输温度和当前位置。</p><aside class="memory"><span>速记</span><p><strong>一句话：EPC 回答“它是谁”，PML 回答“它有什么信息”。</strong></p></aside><p><strong>第7章整体流程：</strong></p><aside class="memory"><span>速记</span><p><strong>读标签 → NS 找地址 → EPCIS 查档案 → PML 展示内容</strong></p></aside><p><strong>快递类比：</strong>快递单号相当于 EPC；根据单号找到快递公司系统相当于 IOT-NS；快递公司的物流数据库相当于 EPCIS；每一条时间、地点和状态记录相当于 PML 描述的信息。</p></div>
-            </article></div>
         </section><section class="chapter" id="chapter-8">
           <header class="chapter-head">
             <span class="chapter-no">08</span>
@@ -883,7 +835,7 @@
           <figure class="memory-map">
             <img src="assets/chapter-8.svg" alt="第8章视觉记忆场景图"
                  width="1200" height="620" style="aspect-ratio:1200/620" loading="eager">
-            <figcaption><b>看图记忆：</b>数据中心像三层数字工厂；数据存储沿着单机、网络、分布式、云端升级。</figcaption>
+            <figcaption><b>看图记忆：</b>数据中心记撑、算、用；云服务记硬、基、平、软；四种技术共同连接、感知、计算并服务人。</figcaption>
           </figure>
 
           <div class="questions"><article class="question has-visual" data-search="1. 数据中心组成">
@@ -898,18 +850,66 @@
                 <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
               </figure>
               <div class="answer"><p><strong>先理解：数据中心就像一座“数字工厂”。</strong> 厂房和水电保证它能运行，机器负责加工数据，业务软件最终向用户提供服务。 一个完整的数据中心从逻辑上分为三部分：</p><aside class="memory"><span>速记</span><p><strong>支撑、计算、业务</strong></p></aside><ul><li>支撑系统：保证数据中心稳定运行，包括机房建筑、供电设备、空调散热、机柜、照明和监控设备。</li><li>计算设备：负责处理、存储和传输数据，包括服务器、存储设备、交换机、路由器和通信设备。</li><li>业务信息系统：直接提供具体服务的软件系统，如银行交易、购物平台、物流查询和物联网监控平台。</li></ul><p><strong>例子：</strong>智慧城市数据中心中，供电和空调属于支撑系统；服务器和硬盘属于计算设备；交通监控和路灯管理平台属于业务信息系统。</p><aside class="memory"><span>速记</span><p><strong>记忆：支撑保运行，计算管数据，业务给服务。</strong></p></aside></div>
-            </article><article class="question has-visual" data-search="4. 物联网数据存储模式">
-              <h3>4. 物联网数据存储模式</h3>
+            </article><article class="question has-visual" data-search="7. 云计算服务类型">
+              <h3>7. 云计算服务类型</h3>
 
               <figure class="concept-map">
-                <a href="assets/questions/ch8-q4.svg" target="_blank" rel="noopener" title="点击查看完整大图">
-                  <img src="assets/questions/ch8-q4.svg" alt="4. 物联网数据存储模式关键词场景记忆图"
+                <a href="assets/questions/ch8-q7.svg" target="_blank" rel="noopener" title="点击查看完整大图">
+                  <img src="assets/questions/ch8-q7.svg" alt="7. 云计算服务类型关键词场景记忆图"
                        width="1200" height="760"
                        style="aspect-ratio:1200/760" loading="eager">
                 </a>
                 <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
               </figure>
-              <div class="answer"><p><strong>先理解：随着数据越来越多，存储方式会从“一台机器保存”，发展到“多台机器协作”，最后由云平台统一提供。</strong></p><aside class="memory"><span>速记</span><p><strong>单、网、分、云</strong></p></aside><ul><li>单机存储：数据保存在一台计算机或设备中；简单、成本低，但容量有限，设备损坏可能导致数据丢失。</li><li>网络存储：通过网络连接专门的存储设备，多台计算机可以共享数据，便于集中管理。</li><li>分布式存储：把数据分散保存到多台服务器，并通常保留副本；容量容易扩展，单台服务器损坏也不容易丢失数据。</li><li>云存储：由云平台提供存储服务，用户按需使用，不必自己购买和维护大量服务器。</li></ul><p><strong>例子：</strong>摄像头把录像存在本地存储卡属于单机存储；公司员工共同访问 NAS 属于网络存储；大型购物网站把数据分散在许多服务器上属于分布式存储；手机照片自动上传云盘属于云存储。</p><aside class="memory"><span>速记</span><p><strong>记忆：单机自己存，网络一起用，分布多机放，云端按需取。</strong></p></aside><aside class="memory"><span>提示</span><p>注：参考答案未直接回答第 8 章第 4 题，此处根据同章填空题整理。</p></aside></div>
+              <div class="answer"><p><strong>先理解：云计算像一栋逐层完善的出租楼。</strong> 可以只租硬件，也可以直接使用最上层的软件。 按服务层次分为四类：</p><aside class="memory"><span>速记</span><p><strong>HaaS → IaaS → PaaS → SaaS</strong></p></aside><ul><li>HaaS（硬件即服务）：提供服务器、存储器等实体硬件资源。</li><li>IaaS（基础设施即服务）：提供虚拟机、网络和存储等基础资源，用户自己安装系统和软件。</li><li>PaaS（平台即服务）：提供开发和运行程序的平台，用户主要负责开发应用。</li><li>SaaS（软件即服务）：直接通过网络使用完整软件，不必安装和维护。</li></ul><p><strong>例子：</strong>租服务器硬件属于 HaaS；租云主机属于 IaaS；在云开发平台部署程序属于 PaaS；使用在线邮箱和在线办公软件属于 SaaS。</p><aside class="memory"><span>速记</span><p><strong>记忆：硬件给机器，设施给环境，平台给开发，软件直接用。</strong></p></aside><aside class="memory"><span>速记</span><p><strong>口诀：硬、基、平、软。越往上，用户管理得越少。</strong></p></aside></div>
+            </article><article class="question has-visual" data-search="10. 普适计算、云计算、泛在网与物联网">
+              <h3>10. 普适计算、云计算、泛在网与物联网</h3>
+
+              <figure class="concept-map">
+                <a href="assets/questions/ch8-q10.svg" target="_blank" rel="noopener" title="点击查看完整大图">
+                  <img src="assets/questions/ch8-q10.svg" alt="10. 普适计算、云计算、泛在网与物联网关键词场景记忆图"
+                       width="1200" height="760"
+                       style="aspect-ratio:1200/760" loading="eager">
+                </a>
+                <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
+              </figure>
+              <div class="answer"><p><strong>先理解：四者共同完成“连接世界、感知物体、处理数据、服务人”的任务。</strong></p><ul><li>泛在网负责“连”：把随处存在的设备和网络连接起来。</li><li>普适计算负责“为人服务”：让计算融入环境，在人不刻意操作时主动提供智能服务。</li><li>物联网负责“感知物”：自动识别、感知和连接各种物体。</li><li>云计算负责“算”：集中存储和分析物联网产生的海量数据。</li></ul><p>它们可以分成两组理解：</p><ul><li>普适计算常与泛在网结合：泛在网提供连接，普适计算构建以人为中心的智能环境。</li><li>物联网常与云计算结合：物联网采集物体数据，云计算负责海量存储和智能处理。</li></ul><p><strong>例子：</strong>教室中的传感器和设备通过泛在网连接；物联网感知人数、温度和光照；云平台分析数据；普适计算最终自动调节灯光和空调，为人提供舒适环境。</p><aside class="memory"><span>速记</span><p><strong>一句话：泛在网负责连，物联网负责感，云计算负责算，普适计算负责服务人。</strong></p></aside><aside class="memory"><span>速记</span><p><strong>共同目标：让信息世界与物理世界融合，四者最终趋向协同发展。</strong></p></aside></div>
+            </article></div>
+        </section><section class="chapter" id="chapter-9">
+          <header class="chapter-head">
+            <span class="chapter-no">09</span>
+            <div><small>CHAPTER</small><h2>第9章 物联网安全技术</h2></div>
+          </header>
+          <figure class="memory-map">
+            <img src="assets/chapter-9.svg" alt="第9章视觉记忆场景图"
+                 width="1200" height="620" style="aspect-ratio:1200/620" loading="eager">
+            <figcaption><b>看图记忆：</b>智能门锁面临终端、接入、传输风险，并用认证、控制、加密、证书、签名、审计建立防线。</figcaption>
+          </figure>
+
+          <div class="questions"><article class="question has-visual" data-search="1. 为什么物联网安全具有特殊性？">
+              <h3>1. 为什么物联网安全具有特殊性？</h3>
+
+              <figure class="concept-map">
+                <a href="assets/questions/ch9-q1.svg" target="_blank" rel="noopener" title="点击查看完整大图">
+                  <img src="assets/questions/ch9-q1.svg" alt="1. 为什么物联网安全具有特殊性？关键词场景记忆图"
+                       width="1200" height="760"
+                       style="aspect-ratio:1200/760" loading="eager">
+                </a>
+                <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
+              </figure>
+              <div class="answer"><p><strong>先理解：物联网“设备多、网络杂、数据敏感”，所以不能只用普通互联网的安全办法。</strong> 物联网安全的特殊性主要体现在三个方面：</p><aside class="memory"><span>速记</span><p><strong>终端、接入、传输</strong></p></aside><ul><li>终端节点特殊：设备数量巨大、类型多样、常常无人值守，而且尺寸、功耗和计算能力有限，容易被破坏、伪造或控制。</li><li>接入安全特殊：需要验证设备、用户和不同网络的身份，防止假设备或非法用户接入。</li><li>传输安全特殊：大量数据通过无线网络传输，位置、健康和金融等敏感信息容易被窃听、泄露或篡改；设备漫游也会增加安全通信的复杂度。</li></ul><p><strong>例子：</strong>智能门锁可能被拆解，攻击者可能伪造设备接入家庭网络，开锁数据还可能在无线传输过程中被窃听。</p><aside class="memory"><span>速记</span><p><strong>口诀：端、接、传。终端防控制，接入验身份，传输防泄露。</strong></p></aside></div>
+            </article><article class="question has-visual" data-search="4. 物联网安全的主要对策">
+              <h3>4. 物联网安全的主要对策</h3>
+
+              <figure class="concept-map">
+                <a href="assets/questions/ch9-q4.svg" target="_blank" rel="noopener" title="点击查看完整大图">
+                  <img src="assets/questions/ch9-q4.svg" alt="4. 物联网安全的主要对策关键词场景记忆图"
+                       width="1200" height="760"
+                       style="aspect-ratio:1200/760" loading="eager">
+                </a>
+                <figcaption><b>关系看图：</b>箭头、汇聚线或共同场景表示关键词之间的流程、协作或对比关系；点击可查看大图。</figcaption>
+              </figure>
+              <div class="answer"><p><strong>先理解：物联网安全就像进入一栋智能大楼，要经过“验身份、查权限、保通信、留记录”的完整防线。</strong> 主要对策包括：</p><ul><li>身份认证：确认用户和设备“是谁”。</li><li>访问控制：决定用户和设备“能够做什么”。</li><li>加密与完整性保护：防止敏感信息被窃听、泄露或篡改。</li><li>证书与 PKI：利用数字证书验证通信双方身份。</li><li>数字签名与抗抵赖：证明信息由谁发送，并防止发送者事后否认。</li><li>安全审计：记录关键操作和异常行为，便于发现问题、追踪责任。</li></ul><p><strong>例子：</strong>智能门锁先验证住户身份，再检查开门权限；开锁指令经过加密和签名，系统最后保存操作日志。</p><aside class="memory"><span>速记</span><p><strong>口诀：认、控、密、证、签、审。</strong></p></aside><aside class="memory"><span>速记</span><p><strong>关系链：认证身份 → 控制权限 → 加密通信 → 证书鉴别 → 签名防抵赖 → 审计可追踪。</strong></p></aside></div>
             </article></div>
         </section>
     </main>

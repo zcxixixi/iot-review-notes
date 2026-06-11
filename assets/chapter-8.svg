@@ -27,35 +27,41 @@
   <rect width="1200" height="620" rx="24" fill="url(#lines)" opacity=".8"/>
   <line x1="58" y1="0" x2="58" y2="620" stroke="#cf7e72" stroke-width="2" opacity=".65"/>
   <text x="86" y="62" class="title">第8章 · 海量数据存储与处理</text>
-  <text x="88" y="91" class="sub">场景：一座三层数字工厂和不断升级的仓库</text>
+  <text x="88" y="91" class="sub">场景：数字工厂、云服务大楼与智慧教室</text>
   <path d="M86 108 C350 103 775 111 1114 106" class="wire" stroke-width="1.5" opacity=".35"/>
 
   <g filter="url(#soft)">
-    <rect x="82" y="145" width="520" height="355" rx="18" class="box"/>
-    <text x="342" y="181" text-anchor="middle" class="key">数据中心 = 三层数字工厂</text>
-    <rect x="135" y="210" width="414" height="78" rx="10" fill="#ead9d0" stroke="#173f61" stroke-width="2"/>
-    <text x="165" y="242" class="label">业务层</text><text x="165" y="269" class="small">交通监控 · 购物 · 银行 · 物流</text>
-    <rect x="135" y="308" width="414" height="78" rx="10" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
-    <text x="165" y="340" class="label">计算层</text><text x="165" y="367" class="small">服务器 · 存储 · 网络设备</text>
-    <rect x="135" y="406" width="414" height="62" rx="10" fill="#d5a84b" stroke="#173f61" stroke-width="2"/>
-    <text x="165" y="444" class="label">支撑层</text><text x="292" y="444" class="small">电力 · 空调 · 机柜 · 监控</text>
+    <rect x="82" y="145" width="450" height="355" rx="18" class="box"/>
+    <text x="307" y="181" text-anchor="middle" class="key">数据中心 = 三层数字工厂</text>
+    <rect x="125" y="210" width="364" height="73" rx="10" fill="#ead9d0" stroke="#173f61" stroke-width="2"/>
+    <text x="151" y="240" class="label">业务系统</text><text x="151" y="266" class="small">银行 · 购物 · 物流 · 监控</text>
+    <rect x="125" y="303" width="364" height="73" rx="10" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <text x="151" y="333" class="label">计算设备</text><text x="151" y="359" class="small">服务器 · 存储 · 网络设备</text>
+    <rect x="125" y="396" width="364" height="73" rx="10" fill="#d5a84b" stroke="#173f61" stroke-width="2"/>
+    <text x="151" y="426" class="label">支撑系统</text><text x="151" y="452" class="small">建筑 · 电力 · 空调 · 机柜</text>
 
-    <rect x="660" y="145" width="455" height="355" rx="18" class="box"/>
-    <text x="888" y="181" text-anchor="middle" class="key">存储升级路线</text>
-    <rect x="695" y="227" width="72" height="92" rx="8" fill="#f3cfaa" stroke="#173f61" stroke-width="2"/>
-    <text x="731" y="280" text-anchor="middle" class="small">单机</text>
-    <rect x="807" y="227" width="82" height="92" rx="8" fill="#6d9271" stroke="#173f61" stroke-width="2"/>
-    <text x="848" y="280" text-anchor="middle" class="small">NAS</text>
-    <g fill="#dce9ef" stroke="#173f61" stroke-width="2">
-      <rect x="930" y="216" width="62" height="46" rx="6"/><rect x="930" y="274" width="62" height="46" rx="6"/><rect x="1005" y="245" width="62" height="46" rx="6"/>
-    </g>
-    <path d="M773 273 H796 M895 273 H920" class="arrow"/>
-    <path d="M718 383 C720 347 765 347 777 373 C793 345 837 352 840 386 C873 388 874 429 844 429 H718 C685 429 684 387 718 383Z" fill="#fff" stroke="#173f61" stroke-width="2"/>
-    <text x="780" y="410" text-anchor="middle" class="label">云存储</text>
-    <path d="M963 332 C961 371 909 371 881 393" class="arrow"/>
-    <text x="888" y="465" text-anchor="middle" class="small">自己存 → 一起用 → 多机放 → 云端取</text>
+    <rect x="570" y="145" width="545" height="355" rx="18" class="box"/>
+    <text x="843" y="181" text-anchor="middle" class="key">云服务逐层完善</text>
+    <rect x="610" y="210" width="110" height="82" rx="10" fill="#d5a84b" stroke="#173f61" stroke-width="2"/>
+    <text x="665" y="244" text-anchor="middle" class="label">HaaS</text><text x="665" y="273" text-anchor="middle" class="tiny">硬件</text>
+    <rect x="742" y="210" width="110" height="82" rx="10" fill="#dce9ef" stroke="#173f61" stroke-width="2"/>
+    <text x="797" y="244" text-anchor="middle" class="label">IaaS</text><text x="797" y="273" text-anchor="middle" class="tiny">基础设施</text>
+    <rect x="874" y="210" width="110" height="82" rx="10" fill="#ead9d0" stroke="#173f61" stroke-width="2"/>
+    <text x="929" y="244" text-anchor="middle" class="label">PaaS</text><text x="929" y="273" text-anchor="middle" class="tiny">开发平台</text>
+    <rect x="1006" y="210" width="74" height="82" rx="10" fill="#6d9271" stroke="#173f61" stroke-width="2"/>
+    <text x="1043" y="244" text-anchor="middle" class="label">SaaS</text><text x="1043" y="273" text-anchor="middle" class="tiny">软件</text>
+    <path d="M725 251H734 M857 251H866 M989 251H998" class="arrow"/>
+
+    <text x="843" y="343" text-anchor="middle" class="key">智慧教室的两组协作</text>
+    <rect x="616" y="370" width="190" height="77" rx="10" fill="#fff" stroke="#173f61" stroke-width="2"/>
+    <text x="711" y="401" text-anchor="middle" class="label">泛在网 → 普适计算</text>
+    <text x="711" y="429" text-anchor="middle" class="tiny">连接环境，主动服务人</text>
+    <rect x="875" y="370" width="190" height="77" rx="10" fill="#fff" stroke="#173f61" stroke-width="2"/>
+    <text x="970" y="401" text-anchor="middle" class="label">物联网 → 云计算</text>
+    <text x="970" y="429" text-anchor="middle" class="tiny">感知物体，集中处理数据</text>
+    <path d="M816 409H864" class="arrow"/>
   </g>
 
   <rect x="82" y="545" width="1036" height="48" rx="12" fill="#173f61"/>
-  <text x="600" y="577" text-anchor="middle" style="font:700 21px 'KaiTi','STKaiti',serif;fill:#fffdf8">支撑保运行，计算管数据，业务给服务；存储记“单、网、分、云”</text>
+  <text x="600" y="577" text-anchor="middle" style="font:700 21px 'KaiTi','STKaiti',serif;fill:#fffdf8">数据中心记“撑、算、用”；云服务记“硬、基、平、软”；四技术记“连、感、算、服务人”</text>
 </svg>
